@@ -1,0 +1,29 @@
+.menu{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    background-color: violet;
+    padding-left: 50px;
+    background-image: url(Logo\ -\ BrandOne.png);
+    background-position: 30px -20px;
+    background-size: 325px 150px;
+    background-repeat: no-repeat;
+}
+
+.menu a{
+    font-size: 50px;    
+    text-decoration: none;
+    display: block; /*pra largura e altura do link ser respeitada*/
+    float: right;
+    width: 250px;
+    color: purple;
+    padding: 14px 20px; /*primerio valor pra cima e pra baixo, segundo valor pra esquerda e direita*/
+
+}
+
+.telaInicio{
+    height: 400px;
+    width: 100%;
+    margin-top: 100px;
+}
