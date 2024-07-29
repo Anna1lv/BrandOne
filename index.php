@@ -3,9 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=x, initial-scale=1.0">
+<<<<<<< HEAD
     <title>BrandOne</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="Lâmpada - BrandOne.png">
+=======
+    <title>Document</title>
+ 
+>>>>>>> 863b29be5bf63d76a112e6655fc2932446a05516
 </head>
 <body>
 
