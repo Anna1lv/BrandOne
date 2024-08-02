@@ -1,3 +1,9 @@
+body{
+    background-image: url(wallpaper\ site.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
 .menu{
     position: fixed;
     top: 0px;
@@ -17,13 +23,39 @@
     display: block; /*pra largura e altura do link ser respeitada*/
     float: right;
     width: 250px;
-    color: purple;
+    color: blueviolet;
     padding: 14px 20px; /*primerio valor pra cima e pra baixo, segundo valor pra esquerda e direita*/
 
 }
 
-.telaInicio{
-    height: 400px;
-    width: 100%;
+.telaInicio1{
+    background-image: url(aq-removebg-preview.png); 
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 300px;
+    width: 1300px;
     margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sobre{
+    color: whitesmoke;
+    height: 50px;
+    width: 1300px;
+    border-radius: 10px;
+    background-color: blueviolet;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.telaInicio2{
+    color: whitesmoke;
+    height: 200px;
+    width: 1300px;
+    margin-top: 25px;
+    background-color: blueviolet;
+    margin-left: auto;
+    margin-right: auto;
+
 }
