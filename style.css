@@ -29,7 +29,8 @@ body{
 }
 
 .telaInicio1{
-    background-image: url(aq-removebg-preview.png); 
+    padding-top: 80px;
+    background-image: url(TESTE.png); 
     background-repeat: no-repeat;
     background-position: center center;
     height: 300px;
@@ -58,4 +59,16 @@ body{
     margin-left: auto;
     margin-right: auto;
 
+}
+
+.telaInicio3{
+    
+    background-image: url(TESTE.png); 
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 300px;
+    width: 1300px;
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
 }
