@@ -22,7 +22,7 @@ body{
     background-position: 0px -15px;
     background-size: 200px 90px;
     background-repeat: no-repeat;
-    opacity: 0.8;
+    opacity: 0,8;
 }
 
 .menu a{
@@ -31,7 +31,7 @@ body{
     text-decoration: none;
     display: block; /*pra largura e altura do link ser respeitada*/
     float: right;
-    width: 250px;
+    width: 150px;
     color: blueviolet;
     padding: 14px 20px; /*primerio valor pra cima e pra baixo, segundo valor pra esquerda e direita*/
 
