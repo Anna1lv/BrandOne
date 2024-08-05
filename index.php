@@ -22,5 +22,7 @@
             compartilhe seus gostos, conheça novos jogos e muito mais! Além disso, apresenta uma interface prática e intuitiva, proporcionando 
             um ambiente confortável para todos.</h1>
     </div>
+
+    <div class='telaInicio3'></div>
 </body>
 </html>
