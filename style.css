@@ -1,3 +1,8 @@
+@font-face {
+	font-family: 'Heyam';
+	src:url(fontes/Heyam.ttf);
+}
+
 body{
     /*background-image: url(wallpaper\ site.gif);*/
     background-repeat: no-repeat;
@@ -14,14 +19,15 @@ body{
     background-color: rgb(255, 255, 255);
     padding-left: 50px;
     background-image: url(Logo\ -\ BrandOne.png);
-    background-position: 0px -10px;
-    background-size: 200px 80px;
+    background-position: 0px -15px;
+    background-size: 200px 90px;
     background-repeat: no-repeat;
     opacity: 0.8;
 }
 
 .menu a{
-    font-size: 50px;    
+    font-family: "Heyam";
+    font-size: 30px;    
     text-decoration: none;
     display: block; /*pra largura e altura do link ser respeitada*/
     float: right;
