@@ -3,6 +3,11 @@
 	src:url(fontes/Heyam.ttf);
 }
 
+@font-face {
+	font-family: 'Cool';
+	src:url(fontes/coolvetica\ rg.otf);
+}
+
 body{
     /*background-image: url(wallpaper\ site.gif);*/
     background-repeat: no-repeat;
@@ -58,6 +63,12 @@ body{
     margin-left: auto;
     margin-right: auto;
     text-align: center;
+    font-family: 'Cool';
+    font-size: 13px;
+    letter-spacing: 2px;
+
+ 
+    
 }
 .telaInicio2{
     color: whitesmoke;
@@ -67,7 +78,13 @@ body{
     background-color: blueviolet;
     margin-left: auto;
     margin-right: auto;
-
+    font-family: 'Cool';
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-align: justify;
+    
+   
+   
 }
 
 .telaInicio3{
@@ -80,4 +97,12 @@ body{
     margin-top: 40px;
     margin-left: auto;
     margin-right: auto;
+}
+
+h1{
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+    padding-top: 10px;
+    
 }
