@@ -6,7 +6,7 @@
     <title>BrandOne</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
-    <link rel="icon" type="image/x-icon" href="Lâmpada - BrandOne.png">
+    <link rel="icon" type="image/x-icon" href="img/Lâmpada - BrandOne.png">
 </head>
 <body>
 
@@ -15,11 +15,11 @@
     </nav> 
 
     <div class="carrossel">
-        <img src="image1.jpeg" class="active" alt="Imagem 1">
-        <img src="image2.png" alt="Imagem 2">
-        <img src="image3.jpg" alt="Imagem 3">
-        <img src="image4.jpg" alt="Imagem 4">
-        <img src="image5.jpg" alt="Imagem 5">
+        <img src="img/1.png" class="active" alt="Imagem 1">
+        <img src="img/2.png" alt="Imagem 2">
+        <img src="img/3.png" alt="Imagem 3">
+        <img src="img/4.png" alt="Imagem 4">
+        <img src="img/5.png" alt="Imagem 5">
     </div>
 
     <div class='sobre'>
