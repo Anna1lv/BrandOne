@@ -24,7 +24,7 @@ body{
     /* background-color: rgb(228, 203, 135);*/
     background-color: rgb(255, 251, 216);
     padding-left: 50px;
-    background-image: url(Logo\ -\ BrandOne.png);
+    background-image: url(img/Logo\ -\ BrandOne.png);
     background-position: 0px -15px;
     background-size: 200px 90px;
     background-repeat: no-repeat;
@@ -94,7 +94,7 @@ body{
 
 .telaInicio3{
     
-    background-image: url(TESTE.png); 
+    background-image: url(img/TESTE.png); 
     background-repeat: no-repeat;
     background-position: center center;
     height: 300px;
