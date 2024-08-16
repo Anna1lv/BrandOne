@@ -21,7 +21,8 @@ body{
     left: 0px;
     height: 50px;
     width: 100%;
-    background-color: rgb(228, 203, 135);
+    /* background-color: rgb(228, 203, 135);*/
+    background-color: rgb(255, 251, 216);
     padding-left: 50px;
     background-image: url(img/Logo\ -\ BrandOne.png);
     background-position: 0px -15px;
@@ -42,34 +43,26 @@ body{
 
 }
 
-.carrossel {
-    background-size: 100%;
-    background-position: center;
+.telaInicio1{
+    padding-top: 80px;
+    background-image: url(TESTE.png); 
+    background-repeat: no-repeat;
+    background-position: center center;
     height: 300px;
     width: 1300px;
     margin-top: 100px;
     margin-left: auto;
     margin-right: auto;
-    overflow: hidden;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-}
-
-.carrossel img {
-    width: 100%;
-    display: none;
-}
-
-.carrossel img.active {
-    display: block;
 }
 
 .sobre{
-    color: whitesmoke;
+    /* color: whitesmoke; */
+    color: rgb(30, 3, 56);
     height: 50px;
     width: 1300px;
     border-radius: 10px;
-    background-color: blueviolet;
+    /* background-color: blueviolet; */
+    background-color: rgb(255, 251, 216);
     margin-left: auto;
     margin-right: auto;
     text-align: center;
@@ -86,6 +79,7 @@ body{
     width: 1300px;
     margin-top: 25px;
     background-color: rgb(255, 251, 216);
+   
     margin-left: auto;
     margin-right: auto;
     font-family: 'Cool';
