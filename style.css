@@ -22,9 +22,10 @@ body{
     height: 50px;
     width: 100%;
     /* background-color: rgb(228, 203, 135);*/
-    background-color: rgb(255, 251, 216);
+    background-image: linear-gradient(to bottom, #FFFBD8, #ECE0F1, #DDC2EB); 
+    /*background-color: rgb(255, 251, 216);*/
     padding-left: 50px;
-    background-image: url(img/Logo\ -\ BrandOne.png);
+    /*background-image: url(img/Logo\ -\ BrandOne.png);*/
     background-position: 0px -15px;
     background-size: 200px 90px;
     background-repeat: no-repeat;
