@@ -10,6 +10,8 @@
 <body>
     
     <nav class="menu">
+        <div class="menulogo">
+        </div>
         <a href="#">Login</a>
     </nav> 
     
