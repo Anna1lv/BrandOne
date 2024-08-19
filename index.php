@@ -41,6 +41,7 @@
 
     </div>
     </div>
+    <br>
     <hr>
         <nav class='insta'>
             <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/06_liv?igsh=MWYxMHc0eGhsbTVseA==', '_self')">
