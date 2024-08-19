@@ -37,7 +37,19 @@
         <script src="script.js"></script>
 
         <div class= 'bloco2'>
+
     </div>
     </div>
+    <hr>
+        <nav class='insta'>
+            <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/06_liv?igsh=MWYxMHc0eGhsbTVseA==', '_self')">
+            <h3 class='name'>Anna Lívia de Souza</h3>
+            <br>
+            <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/lu.kharoll?igsh=MWw2bXp6NzE2NnBxag==', '_self')">
+            <h3 class='name'>Luany Tavares</h3>
+            <br>
+            <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/pactiones?igsh=ZHF6aTA2ZnJ0N3Mz', '_self')">
+            <h3 class='name'>Mateus Pactiones</h3>
+        </nav>
 </body>
 </html>
