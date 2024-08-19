@@ -8,4 +8,4 @@ function showNextImage() {
     images[currentIndex].classList.add('active');
 }
 
-setInterval(showNextImage, 2000);
+setInterval(showNextImage, 3000);
