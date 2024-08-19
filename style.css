@@ -12,7 +12,7 @@ body{
     /*background-image: url(wallpaper\ site.gif);*/
     background-repeat: no-repeat;
     background-size: cover;
-    background-color: rgb(221, 194, 235);
+    background-color: rgb(14, 6, 46);
 }
 
 .menu{
@@ -68,6 +68,7 @@ body{
 .carrossel {
     background-size: 100%;
     background-position: center;
+    box-shadow: 10px 10px 10px  rgb(0, 0, 0);
     height: 300px;
     width: 1300px;
     margin-top: 100px;
@@ -75,7 +76,8 @@ body{
     margin-right: auto;
     overflow: hidden;
     border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /*box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);*/
+    
 }
 
 .carrossel img {
@@ -94,6 +96,7 @@ body{
     width: 1300px;
     border-radius: 10px;
     /* background-color: blueviolet; */
+    box-shadow: 10px 10px 10px  rgb(0, 0, 0);
     background-color: rgb(255, 251, 216);
     margin-left: auto;
     margin-right: auto;
@@ -111,12 +114,15 @@ body{
     width: 1300px;
     margin-top: 25px;
     background-color: rgb(255, 251, 216);
+    box-shadow: 10px 10px 10px  rgb(0, 0, 0);
     margin-left: auto;
     margin-right: auto;
     font-family: 'Cool';
     font-size: 13px;
     letter-spacing: 2px;
     text-align: justify;
+    border-radius: 10px;
+    
     /* teste de cor */
     
    
