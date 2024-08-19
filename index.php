@@ -22,15 +22,19 @@
         <img src="img/4.png" alt="Imagem 4">
         <img src="img/5.png" alt="Imagem 5">
     </div>
-    
-    <div class='sobre'>
-        <h1>Sobre nós</h1>
-    </div>
-    <div class='telaInicio2'>
-        <h1>A Brand One é uma plataforma que reúne seus interesses em jogos em várias comunidades, permitindo que você se conecte com novas pessoas, 
+
+
+    <div class= 'bloco'>
+         <div class= 'bloco1'>
+             <div class='sobre'>
+             <h1>Sobre nós</h1>
+         </div>
+         <div class='telaInicio2'>
+         <h1>A Brand One é uma plataforma que reúne seus interesses em jogos em várias comunidades, permitindo que você se conecte com novas pessoas, 
             compartilhe seus gostos, conheça novos jogos e muito mais! Além disso, apresenta uma interface prática e intuitiva, proporcionando 
             um ambiente confortável para todos.</h1>
         </div>
+<<<<<<< HEAD
         
         <div class='telaInicio3'></div>
 
@@ -45,6 +49,12 @@
             <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/pactiones?igsh=ZHF6aTA2ZnJ0N3Mz', '_self')">
             <h3 class='name'>Mateus Pactiones</h3>
         </nav>
+=======
+>>>>>>> ccc0dc90bdf4fdec81f46427a92d43a25da35ffe
         <script src="script.js"></script>
+
+        <div class= 'bloco2'>
+    </div>
+    </div>
 </body>
 </html>
