@@ -14,10 +14,8 @@
 			<input name="nickname" /><br>
 			<label>Senha:</label>
 			<input type="password" name="senha" /><br>
-            <label>Email:</label>
-			<input name="email" /><br>
-            <label>Telefone:</label>
-			<input name="telefone" /><br>
+			
+          
 			<button type="submit">Login</button>
 		</form>
 		<a href='cadastra.php'>Não tem login? Cadastre-se.</a>

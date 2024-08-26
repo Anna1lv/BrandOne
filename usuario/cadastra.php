@@ -1,7 +1,7 @@
 <html>
 	<head><title>Login</title></head>
 	<body>
-		<h3>Login</h3>
+		<h3>Cadastro de Conta</h3>
 		<form method="post" action="salva.php">
 			<label>Nickname:</label>
 			<input name="nickname" /><br>

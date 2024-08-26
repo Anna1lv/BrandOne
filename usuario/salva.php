@@ -11,6 +11,8 @@
 	/* Recebendo os dados do formul�rio */
 	$nickname = $_POST['nickname'];
 	$senha = $_POST['senha'];
+	$email = $_POST['email'];
+	$telefone = $_POST['telefone'];
 	
 	/* Conectando com o banco de dados para cadastrar registros */
 	$datasource = 'mysql:host=localhost;dbname=brandone';
@@ -18,7 +20,7 @@
 	$pass = 'vertrigo';
 	$db = new PDO($datasource, $user, $pass);
 	
-	$query = "INSERT INTO usuario (nickname, senha, email, telefone) VALUES(?, ?, ?, ?)";			
+	$query = "INSERT INTO usuario (nickname_usu, senha_usu, email_usu, telefone_usu) VALUES(?, ?, ?, ?)";			
 	$stm = $db->prepare($query);
 	$stm->bindParam(1, $nickname);
 	$stm->bindParam(2, $senha);
@@ -33,4 +35,5 @@
 		print "<p>Erro ao cadastrar usuário!</p>";
 		print "<a href='cadastra.php'>Voltar</a>";
 	}	
+
 ?>
