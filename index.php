@@ -13,9 +13,13 @@
     <nav class="menu">
         <div class="menulogo">
         </div>
-        <a href="#">Login</a>
+        <a href="usuario/login.php">Login</a>
     </nav> 
     
+    <br>
+    <br>
+    <br>
+
     <div class="carrossel">
         <img src="img/1.png" class="active" alt="Imagem 1">
         <img src="img/2.png" alt="Imagem 2">
@@ -46,12 +50,12 @@
         <nav class='insta'>
             <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/06_liv?igsh=MWYxMHc0eGhsbTVseA==', '_blank')">
             <h3 class='name'>Anna Lívia de Souza</h3>
-            <br>
+           
             <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/lu.kharoll?igsh=MWw2bXp6NzE2NnBxag==', '_blank')">
-            <h3 class='name'>Luany Tavares</h3>
-            <br>
+            <h3 class='name2'>Luany Tavares</h3>
+            
             <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/pactiones?igsh=ZHF6aTA2ZnJ0N3Mz', '_blank')">
-            <h3 class='name'>Mateus Pactiones</h3>
+            <h3 class='name3'>Mateus Pactiones</h3>
         </nav>
 </body>
 </html>
