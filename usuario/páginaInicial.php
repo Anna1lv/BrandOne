@@ -16,8 +16,8 @@ include_once("verifica.php");
 	<head><title>Pagina Exemplo</title></head>
 <body>
 	<?php 
-		$usuario = $_SESSION['user'];
-		print "<p>Bem vindo, $usuario!"; 
+		$usuario = $_SESSION['nickname'];
+		print "<p>Bem vindo, $nickname!"; 
 	?>
 	<a href='logout.php'>Sair</a>
 	<h3>Exemplo de Aplicação Utilizando Login</h3>

@@ -11,23 +11,20 @@
 session_start();
 
 // Pegando os dados de login enviados.
-$usuario = $_POST['nickname'];
+$nickname = $_POST['nickname'];
 $senha = $_POST['senha'];
-$email = $_POST['email'];
-$telefone = $_POST['telefone'];
+
 
 /* Conectando com o banco de dados para cadastrar registros */
 $datasource = 'mysql:host=localhost;dbname=brandone';
-$nickname = 'root';
-$senha = 'vertrigo';
-$db = new PDO($datasource, $nickname, $senha);
+$user = 'root';
+$pass = 'vertrigo';
+$db = new PDO($datasource, $user, $pass);
 	
-$query = "SELECT * FROM usuario WHERE login=? AND senha=?";
+$query = "SELECT * FROM usuario WHERE nickname=? AND senha=?";
 $stm = $db->prepare($query);
-$stm->bindParam(1, $usuario);
+$stm->bindParam(1, $nickname);
 $stm->bindParam(2, $senha);
-$stm->bindParam(3, $email);
-$stm->bindParam(4, $telefone);
 $stm->execute();
 
 if ($stm -> fetch()) {
@@ -43,4 +40,9 @@ if ($stm -> fetch()) {
 	print "<p>Usuário e/ou Senha Inválidos!</p>";
 	print "<a href='login.php'>Voltar</a>";
 }
+
+if(!$stm->execute()) {
+	echo "Erro: " . implode(":", $stm->errorInfo());
+}
+
 ?>
