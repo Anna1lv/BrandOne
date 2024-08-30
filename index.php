@@ -1,4 +1,8 @@
+<?php
+// Inicia a sessao.
+session_start();
 
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,7 +17,17 @@
     <nav class="menu">
         <div class="menulogo">
         </div>
-        <a href="usuario/login.php">Login</a>
+<?php    
+
+if (isset($_SESSION['nickname'])) {
+	$nickname = $_SESSION['nickname'];
+	print "Ola $nickname!<a href='usuario/logout.php'>sair</a>";
+} else {
+?>
+    <a href="usuario/login.php">Login</a>
+<?php
+}
+?>
     </nav> 
     
     <br>
@@ -35,7 +49,7 @@
              <h1>Sobre nós</h1>
          </div>
          <div class='telaInicio2'>
-         <h1>A Brand One é uma plataforma que reúne seus interesses em jogos em várias comunidades, permitindo que você se conecte com novas pessoas, 
+         <h1 class= 'textoInicio2'>A Brand One é uma plataforma que reúne seus interesses em jogos em várias comunidades, permitindo que você se conecte com novas pessoas, 
             compartilhe seus gostos, conheça novos jogos e muito mais! Além disso, apresenta uma interface prática e intuitiva, proporcionando 
             um ambiente confortável para todos.</h1>
         </div>

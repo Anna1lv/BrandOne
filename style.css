@@ -5,14 +5,14 @@
 
 @font-face {
     font-family: 'Cool';
-    src: url(fontes/coolvetica\ rg.otf);
+    src: url(fontes/MADE\ TOMMY\ Medium_PERSONAL\ USE.otf);
 }
 
 body {
     /*background-image: url(wallpaper\ site.gif);*/
     background-repeat: no-repeat;
     background-size: cover;
-    background-color: rgb(14, 6, 46);
+    background-color: #0d002b;
     margin: 0;
     padding: 0;
 }
@@ -25,6 +25,7 @@ body {
     width: 100%;
     /* background-color: rgb(228, 203, 135);*/
     background-image: linear-gradient(100deg, #fafabb, #FFFBD8, #fafabb);
+   
     padding-left: 50px;
     /*background-image: url(img/Logo\ -\ BrandOne.png);*/
     background-position: 0px -15px;
@@ -89,39 +90,54 @@ body {
 
 .sobre {
     /* color: whitesmoke; */
-    color: #fafabb;
+    /*color: rgb(30, 3, 56); COR ANTERIOR*/
+    color: rgb(109, 0, 0);
     height: 50px;
     width: 780px;
     /*border-radius: 10px; */
-    /* background-color: blueviolet; */
-    /*background-color: rgb(255, 251, 216);*/
+    /* background-color: rgb(255, 251, 216); COR ANTERIOR */
+    background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
     margin-left: auto;
     margin-right: auto;
     text-align: center;
     font-family: 'Cool';
     font-size: 13px;
-    letter-spacing: 2px;
+
 
 
 
 }
 
 .telaInicio2 {
-    color: #fafabb;
-    height: 200px;
+    /*color: rgb(30, 3, 56); COR ANTERIOR*/
+    color: rgb(109, 0, 0);
+    height: 290px;
     /*width: 1300px; largura anteriormente*/
     width: 780px;
     margin-top: 25px;
-    /*background-color: rgb(255, 251, 216);*/
+     /* background-color: rgb(255, 251, 216); COR ANTERIOR*/
+    background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
     margin-left: auto;
     margin-right: auto;
     font-family: 'Cool';
     font-size: 13px;
-    letter-spacing: 2px;
+    padding-top: 30px;
     text-align: justify;
     /*border-radius: 10px;*/
 
     /* teste de cor */
+}
+
+.textoInicio2 {
+   
+    height: 200px;
+    width: 700px;
+   
+    background-color: rgba(255, 230, 0, 0);
+    margin-left: auto;
+    margin-right: auto;
+  
+    
 }
 
 .bloco1 {
@@ -129,13 +145,15 @@ body {
 }
 
 .bloco2{
-    color: #fafabb;
-    /*background-image: linear-gradient(100deg, #fafabb, #FFFBD8, #fafabb);*/
-    height: 275px;
+    background-image: linear-gradient(100deg, #fafabb, #FFFBD8, #fafabb);
+   
+    height: 315px;
     width: 780px;
+    padding-top: 80px;
     position: absolute;
     margin-left: 780px;
-    margin-top: -275px;
+    margin-top: -395px;
+    
 }
 
 

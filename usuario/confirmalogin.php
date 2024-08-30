@@ -13,7 +13,7 @@ $user = 'root';
 $pass = 'vertrigo';
 $db = new PDO($datasource, $user, $pass);
 	
-$query = "SELECT * FROM usuario WHERE nickname=? AND senha=?";
+$query = "SELECT * FROM usuario WHERE nickname_usu=? AND senha_usu=?";
 $stm = $db->prepare($query);
 $stm->bindParam(1, $nickname);
 $stm->bindParam(2, $senha);
@@ -26,7 +26,7 @@ if ($stm -> fetch()) {
 	$_SESSION['nickname'] = $nickname;
 	
 	// Redirecionando para a página inicial.
-	header("location:index.php");
+	header("location:aipapai.php");
 } else {
 	// Caso usuário ou senha estejam incorretos.
 	print "<p>Usuário e/ou Senha Inválidos!</p>";
