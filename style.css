@@ -35,6 +35,7 @@ body {
 
 .menu a {
     margin-top: -55px;
+    margin-right: -40px;
     font-family: "Heyam";
     font-size: 30px;
     text-decoration: none;
@@ -42,7 +43,7 @@ body {
     /*pra largura e altura do link ser respeitada*/
     float: right;
     width: 150px;
-    color: blueviolet;
+    color: rgb(51, 20, 54);
     padding: 14px 20px;
     /*primerio valor pra cima e pra baixo, segundo valor pra esquerda e direita*/
 
@@ -50,11 +51,12 @@ body {
 }
 
 .menulogo {
-    margin-top: 8px;
+    margin-top: 7px;
+    margin-left: -50px;
     height: 50px;
     width: 15%;
     background-size: 200px 90px;
-    background-image: url(img/Logo\ -\ BrandOne\ 2.png);
+    background-image: url(img/Logo\ -\ BrandOne\ 3.png);
     background-position: 0px -17px;
     background-repeat: no-repeat;
 }
@@ -165,26 +167,6 @@ h1 {
 }
 
 hr{
-    margin-top: 50px;
-    margin-bottom: 25px;
-    width: 900px;
-}
-
-.ig{
-    width: 40px;
-    height: 40px;
-    margin-left: 300px;
-}
-
-.name{
-    color: #fafabb;
-    position: absolute;
-    margin-left: 350px;
-    margin-top: -35px;
-
-}
-
-hr{
     margin-top: 300px;
     margin-bottom: 25px;
     width: 900px;
@@ -194,12 +176,30 @@ hr{
     width: 40px;
     height: 40px;
     margin-left: 300px;
+    cursor: pointer;
 }
 
 .name{
     color: #fafabb;
     position: absolute;
-    margin-left: 350px;
+    margin-left: 355px;
     margin-top: -35px;
 
 }
+
+.name2{
+    color: #fafabb;
+    position: absolute;
+    margin-left: 700px;
+    margin-top: -35px;
+
+}
+
+.name3{
+    color: #fafabb;
+    position: absolute;
+    margin-left: 1045px;
+    margin-top: -35px;
+
+}
+
