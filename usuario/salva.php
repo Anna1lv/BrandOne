@@ -29,7 +29,7 @@
 		
 	if($stm->execute()) {
 		print "<p>Cadastro efetuado com sucesso</p>";
-		print "<a href='index.php'>Voltar</a>";
+		print "<a href='paginainicial.php'>Voltar</a>";
 	}
 	else {
 		print "<p>Erro ao cadastrar usuário!</p>";
