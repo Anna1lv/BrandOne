@@ -146,7 +146,7 @@ body {
 
 .bloco2{
     background-image: linear-gradient(100deg, #fafabb, #FFFBD8, #fafabb);
-   
+    background-image: url(img/Em\ breve.png);
     height: 315px;
     width: 780px;
     padding-top: 80px;
