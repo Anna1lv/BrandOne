@@ -1,6 +1,6 @@
 <html>
 	<head><title>Login</title></head>
-	<body>
+	<body class='cadastro'>
 		<h3>Cadastro de Conta</h3>
 		<form method="post" action="salva.php">
 			<label>Nickname:</label>

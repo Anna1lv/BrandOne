@@ -5,19 +5,21 @@
     <meta name="viewport" content="width=x, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="img/Lâmpada - BrandOne.png">
+	<link rel="icon" type="image/x-icon" href="img/Lâmpada - BrandOne.png">
 </head>
-	<body>
-		<h3>Login</h3>
-		<form method="post" action="confirmalogin.php">
-			<label>Nickname:</label>
-			<input name="nickname" /><br>
-			<label>Senha:</label>
-			<input type="password" name="senha" /><br>
-			
-          
-			<button type="submit">Login</button>
-		</form>
-		<a href='cadastra.php'>Não tem login? Cadastre-se.</a>
+	<body class='login'>
+        <div class="logo">
+        </div>
+		<div class='boxCenter'>
+			<h3>Login</h3>
+			<form method="post" action="confirmalogin.php">
+				<label class='mylabel'>Nickname:</label>
+				<input name="nickname" size="17" placeholder="Digite seu nickname" maxlenght="40"/><br>
+				<label class='mylabel'>Senha:</label>
+				<input type="password" name="senha" size="17"><br>
+				<br><button type="submit">Login</button>
+			</form> <br>
+			<a href='cadastra.php'>Não tem login? Cadastre-se.</a>
+		</div>
 	</body>
 </html>
