@@ -1,10 +1,10 @@
-/*.login{
+.login{
   background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
   color: white;
-}*/
+}
 
 .logo{
-    background-image: url(img/Logo\ -\ BrandOne\ 3.png);
+    background-image: url("../img/test.png");
     width: 1000px;
     height: 150px;
     border: solid;
@@ -13,8 +13,9 @@
     margin-top: 20px;
 
 }
+
 body{
-    background-image: url(img/Logo\ -\ BrandOne\ 3.png);
+    background-image: url("../img/test.png");
 }
 .boxCenter{
     background-color:  #0d002b;
@@ -29,6 +30,7 @@ body{
     box-shadow: 10px 10px 15px black; /*sombreamento das bordas*/
     text-align: center;
     padding-top: 90px;
+
 }
 
 .mylabel{
@@ -38,6 +40,21 @@ body{
 }
 
 .cadastro{
- background-color:  #0d002b;   
- color: rgb(109, 0, 0);
+    background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
+    color: white;
+}
+.divCadastra{
+    background-color:  #0d002b;
+    margin-left: auto;
+    border: 2px solid black;
+    width: 500px;
+    height: 290px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    border-radius: 30px 30px; /*borda arredondada*/
+    box-shadow: 10px 10px 15px black; /*sombreamento das bordas*/
+    text-align: center;
+    padding-top: 90px;
+    color: white;
 }
