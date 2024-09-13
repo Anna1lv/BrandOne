@@ -15,33 +15,25 @@ session_start();
 <body>
     
     <nav class="menu">
-        <div class="menulogo">
-        </div>
+        
 <?php    
-
-if (isset($_SESSION['nickname'])) {
-	$nickname = $_SESSION['nickname'];
-	print "Ola $nickname!<a href='usuario/logout.php'>sair</a>";
-} else {
+        if (isset($_SESSION['nickname'])) {
+	        $nickname = $_SESSION['nickname'];
+	        print "Olá $nickname!
+            <a href='usuario/logout.php'>sair</a>";
+        } 
+        else {
 ?>
-    <a href="usuario/login.php">Login</a>
+            <a href="usuario/login.php">Login</a>
 <?php
-}
+           
+        }
 ?>
     </nav> 
     
     <br>
     <br>
     <br>
-
-    <div class="carrossel">
-        <img src="img/1.png" class="active" alt="Imagem 1">
-        <img src="img/2.png" alt="Imagem 2">
-        <img src="img/3.png" alt="Imagem 3">
-        <img src="img/4.png" alt="Imagem 4">
-        <img src="img/5.png" alt="Imagem 5">
-    </div>
-
 
     <div class= 'bloco'>
          <div class= 'bloco1'>

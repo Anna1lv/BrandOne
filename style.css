@@ -12,30 +12,25 @@ body {
     /*background-image: url(wallpaper\ site.gif);*/
     background-repeat: no-repeat;
     background-size: cover;
-    background-color: #0d002b;
+    background-color: #0a0322;
+    overflow-x: hidden;
     margin: 0;
     padding: 0;
 }
 
 .menu {
-    position: fixed;
-    top: 0px;
-    left: 0px;
-    height: 75px;
-    width: 100%;
+    position: relative;
+    height: 358px;
+    width: 1550px;
     /* background-color: rgb(228, 203, 135);*/
-    background-image: linear-gradient(100deg, #fafabb, #FFFBD8, #fafabb);
-   
-    padding-left: 50px;
+    background-image: url(img/Banner\ Hollow\ Knight\ 2.png);
     /*background-image: url(img/Logo\ -\ BrandOne.png);*/
-    background-position: 0px -15px;
     background-repeat: no-repeat;
-    opacity: 0, 8;
+    background-size: cover;
+    /* background-size: 6.66%; */
 }
 
 .menu a {
-    margin-top: -55px;
-    margin-right: -40px;
     font-family: "Heyam";
     font-size: 30px;
     text-decoration: none;
@@ -43,14 +38,24 @@ body {
     /*pra largura e altura do link ser respeitada*/
     float: right;
     width: 150px;
-    color: rgb(51, 20, 54);
-    padding: 14px 20px;
+    color: #FCCD76;
+    padding: 45px 0px;
     /*primerio valor pra cima e pra baixo, segundo valor pra esquerda e direita*/
-
-
 }
 
-.menulogo {
+.menu a:hover {
+    font-family: "Heyam";
+    font-size: 30px;
+    text-decoration: none;
+    display: block;
+    /*pra largura e altura do link ser respeitada*/
+    float: right;
+    width: 150px;
+    color: #a74c87;
+    padding: 45px 0px;
+}
+
+/* .menulogo {
     margin-top: 7px;
     margin-left: -50px;
     height: 50px;
@@ -59,23 +64,22 @@ body {
     background-image: url(img/Logo\ -\ BrandOne\ 3.png);
     background-position: 0px -17px;
     background-repeat: no-repeat;
-}
+} */
 
 
-
-.carrossel {
+ /* .carrossel {
     background-size: 100%;
     background-position: center;
-    /*height: 300px;
-    width: 1300px;*/
+    height: 300px;
+    width: 1300px;
     height: 100%;
     width: 1560px;
     margin-top: 60px;
     margin-left: auto;
     margin-right: auto;
     overflow: hidden;
-    /*border-radius: 10px;*/
-    /*box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);*/
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 
 }
 
@@ -86,7 +90,7 @@ body {
 
 .carrossel img.active {
     display: block;
-}
+} */
 
 .sobre {
     /* color: whitesmoke; */
