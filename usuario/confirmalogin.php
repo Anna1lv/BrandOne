@@ -26,7 +26,7 @@ if ($stm -> fetch()) {
 	$_SESSION['nickname'] = $nickname;
 	
 	// Redirecionando para a página inicial.
-	header("location:aipapai.php");
+	header("location:interesse.php");
 } else {
 	// Caso usuário ou senha estejam incorretos.
 	print "<p>Usuário e/ou Senha Inválidos!</p>";

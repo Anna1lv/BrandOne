@@ -1,0 +1,91 @@
+@font-face {
+    font-family: 'Heyam';
+    src: url(../fontes/Heyam.ttf);
+}
+
+
+
+body{
+    background-color: rgb(24, 5, 43);
+}
+
+.menu {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    height: 60px;
+    width: 100%;
+    background-color: aliceblue;
+    background-repeat: no-repeat;
+    text-align: center;
+    }
+
+
+.tudo{
+    padding-top: 75px;
+    overflow: hidden;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.menu .login{
+    background-color: rgb(186, 223, 255);
+    box-shadow: 3px 3px rgb(92, 179, 255);
+    width: 100px;
+    height: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    font-family: "Heyam";
+    border-radius: 70px;
+    font-size: 25px;
+    text-align: center;
+
+}
+.login {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    
+}
+
+a {
+    text-decoration: none;
+}
+
+.mine{
+    
+   
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+    background-image: url(../img/minecraft.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.one{
+    background-color: antiquewhite;
+
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+
+}
+
+.interesse2{
+    margin-left: 50px;
+    float: left;
+    
+}
+
+.interesse1{
+    float: left;
+    
+    margin-left: 40px;
+}
+   
