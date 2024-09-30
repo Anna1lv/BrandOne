@@ -48,6 +48,8 @@ session_start();
         <script src="script.js"></script>
 
         <div class= 'bloco2'>
+            
+        <div class= 'bloco3'>
 
     </div>
     </div>
