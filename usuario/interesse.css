@@ -21,12 +21,14 @@ body{
     }
 
 
-.tudo{
-    padding-top: 75px;
-    overflow: hidden;
-    margin-left: auto;
-    margin-right: auto;
-}
+    .tudo{
+        width: 1530px;
+        padding-top: 75px;
+        overflow: hidden;
+        margin-left: auto;
+        margin-right: auto;
+        /*border: 5px solid yellow;*/
+    }
 
  .sair{
    
