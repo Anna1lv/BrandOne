@@ -4,6 +4,9 @@
 		<link rel="stylesheet" href="style.css">
 	</head>
 	<body class='cadastro'>
+		<div class="logo">
+			
+		</div>
 		<div class='boxCenter'>
 		<h3>Cadastro de Conta</h3>
 		<form method="post" action="salva.php">
