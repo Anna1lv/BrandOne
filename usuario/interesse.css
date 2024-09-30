@@ -6,7 +6,7 @@
 
 
 body{
-    background-color: rgb(24, 5, 43);
+    background-color:  #0a0322;
 }
 
 .menu {
@@ -15,7 +15,7 @@ body{
     left: 0px;
     height: 60px;
     width: 100%;
-    background-color: aliceblue;
+    background-color:  #fccd76;
     background-repeat: no-repeat;
     text-align: center;
     }
@@ -28,37 +28,61 @@ body{
     margin-right: auto;
 }
 
-.menu .login{
-    background-color: rgb(186, 223, 255);
-    box-shadow: 3px 3px rgb(92, 179, 255);
+ .sair{
+   
     width: 100px;
+    height: 30px;
+    font-family: "Heyam";
+    margin-top: 20px;
+   
+    font-size: 25px;
+    text-align: center;
+    color:  #0a0322;
+}
+
+.prosseguir{
+   
+    width: 100px;
+    height: 30px;
+    font-family: "Heyam";
+    margin-top: -45px;
+    font-size: 25px;
+    text-align: center;
+    float: right;
+    margin-right: 30px;
+    color: #0a0322;
+}
+
+
+.selecione{
+    background-color:  #fcdca0;
+    box-shadow: 3px 3px #c79332;
+    width: 300px;
     height: 30px;
     margin-left: auto;
     margin-right: auto;
-    margin-top: 30px;
+    margin-top: -20px;
     font-family: "Heyam";
     border-radius: 70px;
     font-size: 25px;
     text-align: center;
+    padding-top: 6px;
+    padding-bottom: 5px
+    #0a0322;
 
 }
-.login {
-    padding-top: 10px;
-    padding-bottom: 10px;
-    
-}
+
 
 a {
     text-decoration: none;
+    color: #0a0322;
 }
 
 .mine{
-    
-   
     height: 145px;
     width: 700px;
     margin-bottom: 50px;
-    background-image: url(../img/minecraft.png);
+    background-image: url(../img/mine1.png);
     background-size: cover;    
     border-radius: 20px;
     box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
@@ -68,12 +92,127 @@ a {
 
 }
 
-.one{
-    background-color: antiquewhite;
-
+.oneshot{
     height: 145px;
     width: 700px;
     margin-bottom: 50px;
+    background-image: url(../img/oneshot2.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.thesims{
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+    background-image: url(../img/thesims3.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hollowknight{
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+    background-image: url(../img/hollownight4.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.cuphead{
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+    background-image: url(../img/cuphead5.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stardewvalley{
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+    background-image: url(../img/stardewvalley6.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.mario{
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+    background-image: url(../img/mario7.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.pokemon{
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+    background-image: url(../img/pokemon8.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.tlou{
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+    background-image: url(../img/tlou9.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.ittwo{
+    height: 145px;
+    width: 700px;
+    margin-bottom: 50px;
+    background-image: url(../img/ittakes10.png);
+    background-size: cover;    
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.164);
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
 
 }
 
