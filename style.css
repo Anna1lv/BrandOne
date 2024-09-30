@@ -18,6 +18,10 @@ body {
     padding: 0;
 }
 
+.geral{
+    position: absolute; top: 82%; left: 50%; transform: translate(-50%, -50%);
+}
+
 .menu {
     position: relative;
     height: 358px;

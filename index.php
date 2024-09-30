@@ -13,7 +13,7 @@ session_start();
     <link rel="icon" type="image/x-icon" href="img/Lâmpada - BrandOne.png">
 </head>
 <body>
-    
+    <div class="geral">
     <nav class="menu">
         
 <?php    
@@ -65,5 +65,6 @@ session_start();
             <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/pactiones?igsh=ZHF6aTA2ZnJ0N3Mz', '_blank')">
             <h3 class='name3'>Mateus Pactiones</h3>
         </nav>
+    </div>
 </body>
 </html>
