@@ -28,17 +28,17 @@
     
     <div class=interesse1>
         <div class='mine' onclick="addInteresse(1, 'mine')"></div>
-        <div class='oneshot' onclick="addInteresse(2)"></div>
-        <div class='thesims' onclick="addInteresse(3)"></div>
-        <div class='hollowknight' onclick="addInteresse(4)"></div>
-        <div class='cuphead' onclick="addInteresse(5)"></div>
+        <div class='oneshot' onclick="addInteresse(2, 'oneshot')"></div>
+        <div class='thesims' onclick="addInteresse(3, 'thesims')"></div>
+        <div class='hollowknight' onclick="addInteresse(4, 'hollowknight')"></div>
+        <div class='cuphead' onclick="addInteresse(5, 'cuphead')"></div>
     </div>
     <div class=interesse2>
-        <div class='stardewvalley' onclick="addInteresse(6)"></div>
-        <div class='mario' onclick="addInteresse(7)"></div>
-        <div class='pokemon' onclick="addInteresse(8)"></div>
-        <div class='tlou' onclick="addInteresse(9)"></div>
-        <div class='ittwo' onclick="addInteresse(10)"></div>
+        <div class='stardewvalley' onclick="addInteresse(6, 'stardewvalley')"></div>
+        <div class='mario' onclick="addInteresse(7, 'mario')"></div>
+        <div class='pokemon' onclick="addInteresse(8, 'pokemon')"></div>
+        <div class='tlou' onclick="addInteresse(9, 'tlou')"></div>
+        <div class='ittwo' onclick="addInteresse(10, 'ittwo')"></div>
     </div>
     </div>
 
