@@ -1,0 +1,134 @@
+-- phpMyAdmin SQL Dump
+-- version 4.8.5
+-- https://www.phpmyadmin.net/
+--
+-- Host: localhost
+-- Generation Time: 04-Out-2024 às 14:01
+-- Versão do servidor: 5.7.25
+-- versão do PHP: 7.1.26
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+SET AUTOCOMMIT = 0;
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+
+--
+-- Database: `brandone`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Estrutura da tabela `interesse`
+--
+
+CREATE TABLE `interesse` (
+  `interesseid` int(11) NOT NULL,
+  `jogo` enum('minecraft','oneshot','thesims','hollownight','cuphead','stardewvalley','supermario','pokemon','tlou','ittwo') COLLATE utf8_bin NOT NULL,
+  `nickname_usu` varchar(15) COLLATE utf8_bin NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+
+--
+-- Extraindo dados da tabela `interesse`
+--
+
+INSERT INTO `interesse` (`interesseid`, `jogo`, `nickname_usu`) VALUES
+(1, 'oneshot', 'teste'),
+(2, 'minecraft', 'teste');
+
+-- --------------------------------------------------------
+
+--
+-- Estrutura da tabela `timeline`
+--
+
+CREATE TABLE `timeline` (
+  `id_timeline` int(11) NOT NULL,
+  `id_interesse` int(11) NOT NULL,
+  `coment_timeline` varchar(300) COLLATE utf8_bin NOT NULL,
+  `respo_timeline` varchar(300) COLLATE utf8_bin NOT NULL,
+  `datahora_timeline` datetime NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+
+-- --------------------------------------------------------
+
+--
+-- Estrutura da tabela `usuario`
+--
+
+CREATE TABLE `usuario` (
+  `nickname_usu` varchar(15) COLLATE utf8_bin NOT NULL,
+  `email_usu` varchar(50) COLLATE utf8_bin NOT NULL,
+  `senha_usu` varchar(15) COLLATE utf8_bin NOT NULL,
+  `telefone_usu` varchar(12) COLLATE utf8_bin NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+
+--
+-- Extraindo dados da tabela `usuario`
+--
+
+INSERT INTO `usuario` (`nickname_usu`, `email_usu`, `senha_usu`, `telefone_usu`) VALUES
+('teste', 'teste@gmail.com', 'teste', '999999999'),
+('teste3', 'teste3@gmail.com', 'teste', '1167887986'),
+('teste4', 'teste4@gmail.com', 'teste4', '000000000');
+
+--
+-- Indexes for dumped tables
+--
+
+--
+-- Indexes for table `interesse`
+--
+ALTER TABLE `interesse`
+  ADD PRIMARY KEY (`interesseid`),
+  ADD KEY `fk_nickname_usu` (`nickname_usu`);
+
+--
+-- Indexes for table `timeline`
+--
+ALTER TABLE `timeline`
+  ADD PRIMARY KEY (`id_timeline`),
+  ADD KEY `id_interesse` (`id_interesse`);
+
+--
+-- Indexes for table `usuario`
+--
+ALTER TABLE `usuario`
+  ADD PRIMARY KEY (`nickname_usu`);
+
+--
+-- AUTO_INCREMENT for dumped tables
+--
+
+--
+-- AUTO_INCREMENT for table `interesse`
+--
+ALTER TABLE `interesse`
+  MODIFY `interesseid` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+
+--
+-- Constraints for dumped tables
+--
+
+--
+-- Limitadores para a tabela `interesse`
+--
+ALTER TABLE `interesse`
+  ADD CONSTRAINT `fk_nickname_usu` FOREIGN KEY (`nickname_usu`) REFERENCES `usuario` (`nickname_usu`) ON DELETE CASCADE ON UPDATE CASCADE;
+
+--
+-- Limitadores para a tabela `timeline`
+--
+ALTER TABLE `timeline`
+  ADD CONSTRAINT `timeline_ibfk_1` FOREIGN KEY (`id_interesse`) REFERENCES `timeline` (`id_timeline`);
+COMMIT;
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
