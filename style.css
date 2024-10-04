@@ -19,7 +19,7 @@ body {
 }
 
 .geral{
-    position: absolute; top: 82%; left: 50%; transform: translate(-50%, -50%);
+    position: absolute; top: 75%; left: 50%; transform: translate(-50%, -50%);
 }
 
 .menu {
@@ -101,11 +101,11 @@ body {
     /*color: rgb(30, 3, 56); COR ANTERIOR*/
     color: rgb(109, 0, 0);
     height: 50px;
-    width: 800px;
+    width: 895px;
     /*border-radius: 10px; */
     /* background-color: rgb(255, 251, 216); COR ANTERIOR */
-    background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
-    margin-left: 420px;
+    background-image: url(img/bgsob.png);
+    margin-left: 325px;
     margin-right: auto;
     text-align: center;
     font-family: 'Cool';
@@ -119,13 +119,13 @@ body {
 .telaInicio2 {
     /*color: rgb(30, 3, 56); COR ANTERIOR*/
     color: rgb(109, 0, 0);
-    height: 290px;
+    height: 500px;
     /*width: 1300px; largura anteriormente*/
-    width: 800px;
+    width: 895px;
     margin-top: 25px;
      /* background-color: rgb(255, 251, 216); COR ANTERIOR*/
     background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
-    margin-left: 420px;
+    margin-left: 325px;
     margin-right: auto;
     font-family: 'Cool';
     font-size: 13px;
@@ -163,6 +163,19 @@ body {
     margin-left: 1220px;
     margin-top: -395px;
 }
+
+.bloco3{
+    background-image: linear-gradient(100deg, #fafabb, #FFFBD8, #fafabb);
+    background-image: url(img/Em\ Breve.gif); 
+    height: 576px;
+    width: 324px;
+    background-repeat: no-repeat;
+    padding-top: 80px;
+    position: absolute;
+    margin-right: 1220px;
+    margin-top: -395px;
+}
+
 
 h1 {
     margin-left: 20px;

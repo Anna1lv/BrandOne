@@ -45,14 +45,13 @@ session_start();
             compartilhe seus gostos, conheça novos jogos e muito mais! Além disso, apresenta uma interface prática e intuitiva, proporcionando 
             um ambiente confortável para todos.</h1>
         </div>
-        <script src="script.js"></script>
+        <!-- <script src="script.js"></script> -->
 
-        <div class= 'bloco2'>
-            
-        <div class= 'bloco3'>
-
+        <div class= 'bloco2'></div>    
+        <div class= 'bloco3'></div>
     </div>
-    </div>
+    <br>
+    <br>
     <br>
     <hr>
         <nav class='insta'>
