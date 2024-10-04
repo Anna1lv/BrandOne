@@ -27,18 +27,18 @@
     <div class='tudo'>     
     
     <div class=interesse1>
-        <div class='mine' onclick="addInteresse(1)"></div>
-        <div class='oneshot' onclick="window.open('addinteresse.php?interesse=2','_self')"></div>
-        <div class='thesims' onclick="window.open('addinteresse.php?interesse=3','_self')"></div>
-        <div class='hollowknight' onclick="window.open('addinteresse.php?interesse=4','_self')"></div>
-        <div class='cuphead' onclick="window.open('addinteresse.php?interesse=5','_self')"></div>
+        <div class='mine' onclick="addInteresse(1, 'mine')"></div>
+        <div class='oneshot' onclick="addInteresse(2)"></div>
+        <div class='thesims' onclick="addInteresse(3)"></div>
+        <div class='hollowknight' onclick="addInteresse(4)"></div>
+        <div class='cuphead' onclick="addInteresse(5)"></div>
     </div>
     <div class=interesse2>
-        <div class='stardewvalley' onclick="window.open('addinteresse.php?interesse=6','_self')"></div>
-        <div class='mario' onclick="window.open('addinteresse.php?interesse=7','_self')"></div>
-        <div class='pokemon' onclick="window.open('addinteresse.php?interesse=8','_self')"></div>
-        <div class='tlou' onclick="window.open('addinteresse.php?interesse=9','_self')"></div>
-        <div class='ittwo' onclick="window.open('addinteresse.php?interesse=10','_self')"></div>
+        <div class='stardewvalley' onclick="addInteresse(6)"></div>
+        <div class='mario' onclick="addInteresse(7)"></div>
+        <div class='pokemon' onclick="addInteresse(8)"></div>
+        <div class='tlou' onclick="addInteresse(9)"></div>
+        <div class='ittwo' onclick="addInteresse(10)"></div>
     </div>
     </div>
 
