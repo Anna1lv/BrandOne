@@ -14,8 +14,7 @@ session_start();
 </head>
 <body>
     <div class="geral">
-    <nav class="menu">
-        
+    <nav class="menu">        
 <?php    
         if (isset($_SESSION['nickname'])) {
 	        $nickname = $_SESSION['nickname'];
