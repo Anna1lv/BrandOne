@@ -22,14 +22,70 @@ function atualizaEstado(){
       document.getElementById('mine').style.backgroudImage = "url(mine2.png)";
     }
     else {
-      document.getElementById('mine').style.backgroudImage = "url(xx1.png)";
+      document.getElementById('mine').style.backgroudImage = "url(mine1.png)";
+    }
+
+    if(estado.oneshot){
+      document.getElementById('oneshot').style.backgroudImage = "url(oneshot2.png)";
+    }
+    else {
+      document.getElementById('oneshot').style.backgroudImage = "url(oneshot1.png)";
+    }
+
+    if(estado.thesims){
+      document.getElementById('thesims').style.backgroudImage = "url(thesims2.png)";
+    }
+    else {
+      document.getElementById('thesims').style.backgroudImage = "url(thesims1.png)";
+    }
+
+    if(estado.hollowknight){
+      document.getElementById('hollowknight').style.backgroudImage = "url(hollowknight2.png)";
+    }
+    else {
+      document.getElementById('hollowknight').style.backgroudImage = "url(hollowknight1.png)";
+    }
+
+    if(estado.cuphead){
+      document.getElementById('cuphead').style.backgroudImage = "url(cuphead2.png)";
+    }
+    else {
+      document.getElementById('cuphead').style.backgroudImage = "url(cuphead1.png)";
+    }
+
+    if(estado.stardewvalley){
+      document.getElementById('stardewvalley').style.backgroudImage = "url(stadewvalley2.png)";
+    }
+    else {
+      document.getElementById('stardewvalley').style.backgroudImage = "url(stardewvalley1.png)";
+    }
+
+    if(estado.mario){
+      document.getElementById('mario').style.backgroudImage = "url(mario2.png)";
+    }
+    else {
+      document.getElementById('maria').style.backgroudImage = "url(mario1.png)";
+    }
+
+    if(estado.pokemon){
+      document.getElementById('pokemon').style.backgroudImage = "url(pokemon2.png)";
+    }
+    else {
+      document.getElementById('pokemon').style.backgroudImage = "url(pokemon1.png)";
     }
 
     if(estado.tlou){
-      document.getElementById('tlou').style.backgroudImage = "url(xx2.png)";
+      document.getElementById('tlou').style.backgroudImage = "url(tlou2.png)";
     }
     else {
-      document.getElementById('tlou').style.backgroudImage = "url(xx1.png)";
+      document.getElementById('tlou').style.backgroudImage = "url(tlou1.png)";
+    }
+
+    if(estado.oneshot){
+      document.getElementById('ittwo').style.backgroudImage = "url(ittwo2.png)";
+    }
+    else {
+      document.getElementById('ittwo').style.backgroudImage = "url(ittwo1.png)";
     }
 
   }

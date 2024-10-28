@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost
--- Generation Time: 04-Out-2024 às 14:01
+-- Generation Time: 28-Out-2024 às 12:45
 -- Versão do servidor: 5.7.25
 -- versão do PHP: 7.1.26
 
@@ -21,6 +21,8 @@ SET time_zone = "+00:00";
 --
 -- Database: `brandone`
 --
+CREATE DATABASE IF NOT EXISTS `brandone` DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
+USE `brandone`;
 
 -- --------------------------------------------------------
 
@@ -29,18 +31,22 @@ SET time_zone = "+00:00";
 --
 
 CREATE TABLE `interesse` (
-  `interesseid` int(11) NOT NULL,
+  `id_interesse` int(11) NOT NULL,
   `jogo` enum('minecraft','oneshot','thesims','hollownight','cuphead','stardewvalley','supermario','pokemon','tlou','ittwo') COLLATE utf8_bin NOT NULL,
-  `nickname_usu` varchar(15) COLLATE utf8_bin NOT NULL
+  `nickname_usu` varchar(15) COLLATE utf8_bin NOT NULL,
+  `status` enum('ativo','inativo') COLLATE utf8_bin NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
 
 --
 -- Extraindo dados da tabela `interesse`
 --
 
-INSERT INTO `interesse` (`interesseid`, `jogo`, `nickname_usu`) VALUES
-(1, 'oneshot', 'teste'),
-(2, 'minecraft', 'teste');
+INSERT INTO `interesse` (`id_interesse`, `jogo`, `nickname_usu`, `status`) VALUES
+(61, 'oneshot', 'teste', 'ativo'),
+(62, 'minecraft', 'teste', 'ativo'),
+(63, 'supermario', 'teste', 'ativo'),
+(64, 'hollownight', 'teste', 'ativo'),
+(65, 'pokemon', 'teste', 'ativo');
 
 -- --------------------------------------------------------
 
@@ -74,9 +80,9 @@ CREATE TABLE `usuario` (
 --
 
 INSERT INTO `usuario` (`nickname_usu`, `email_usu`, `senha_usu`, `telefone_usu`) VALUES
-('teste', 'teste@gmail.com', 'teste', '999999999'),
-('teste3', 'teste3@gmail.com', 'teste', '1167887986'),
-('teste4', 'teste4@gmail.com', 'teste4', '000000000');
+('Anna', 'annalv022@gmail.comm', '1234', '56565656'),
+('teste', 'teste@gmail.com', 'teste', '9 9999 9999'),
+('teste2', 'cassio12@corinthians.com', '1234', '9 9999 9999');
 
 --
 -- Indexes for dumped tables
@@ -86,7 +92,7 @@ INSERT INTO `usuario` (`nickname_usu`, `email_usu`, `senha_usu`, `telefone_usu`)
 -- Indexes for table `interesse`
 --
 ALTER TABLE `interesse`
-  ADD PRIMARY KEY (`interesseid`),
+  ADD PRIMARY KEY (`id_interesse`),
   ADD KEY `fk_nickname_usu` (`nickname_usu`);
 
 --
@@ -94,7 +100,7 @@ ALTER TABLE `interesse`
 --
 ALTER TABLE `timeline`
   ADD PRIMARY KEY (`id_timeline`),
-  ADD KEY `id_interesse` (`id_interesse`);
+  ADD KEY `timeline_ibfk_1` (`id_interesse`);
 
 --
 -- Indexes for table `usuario`
@@ -110,7 +116,7 @@ ALTER TABLE `usuario`
 -- AUTO_INCREMENT for table `interesse`
 --
 ALTER TABLE `interesse`
-  MODIFY `interesseid` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id_interesse` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=66;
 
 --
 -- Constraints for dumped tables
@@ -126,7 +132,7 @@ ALTER TABLE `interesse`
 -- Limitadores para a tabela `timeline`
 --
 ALTER TABLE `timeline`
-  ADD CONSTRAINT `timeline_ibfk_1` FOREIGN KEY (`id_interesse`) REFERENCES `timeline` (`id_timeline`);
+  ADD CONSTRAINT `timeline_ibfk_1` FOREIGN KEY (`id_interesse`) REFERENCES `interesse` (`id_interesse`);
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

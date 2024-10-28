@@ -8,6 +8,14 @@
 	<link rel="icon" type="image/x-icon" href="img/Lâmpada - BrandOne.png">
 </head>
 	<body class='login'>
+		<div class = "bk1"> 
+			<div class="logo"> </div>
+		</div>  
+
+		<div class = "bk2"> 
+			
+		</div> 
+		
         <div class="logo">
 			
         </div>
