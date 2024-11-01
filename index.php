@@ -50,17 +50,15 @@ session_start();
         <div class= 'bloco3'></div>
     </div>
     <br>
-    <br>
-    <br>
     <hr>
         <nav class='insta'>
             <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/06_liv?igsh=MWYxMHc0eGhsbTVseA==', '_blank')">
             <h3 class='name'>Anna Lívia de Souza</h3>
            
-            <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/lu.kharoll?igsh=MWw2bXp6NzE2NnBxag==', '_blank')">
+            <img class="ig2" src="img/instagram.png" onclick="window.open('https://www.instagram.com/lu.kharoll?igsh=MWw2bXp6NzE2NnBxag==', '_blank')">
             <h3 class='name2'>Luany Tavares</h3>
             
-            <img class="ig" src="img/instagram.png" onclick="window.open('https://www.instagram.com/pactiones?igsh=ZHF6aTA2ZnJ0N3Mz', '_blank')">
+            <img class="ig3" src="img/instagram.png" onclick="window.open('https://www.instagram.com/pactiones?igsh=ZHF6aTA2ZnJ0N3Mz', '_blank')">
             <h3 class='name3'>Mateus Pactiones</h3>
         </nav>
     </div>
