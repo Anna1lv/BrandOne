@@ -15,7 +15,7 @@
 
 		<div class='centralizar'> 
 			<div class='boxCenter'>
-				<h3>Login</h3>
+				<h3 class='loginh3'>Login</h3>
 				<form method="post" action="confirmalogin.php">
 					<label class='mylabel'>Nickname:</label>
 					<input name="nickname" size="17" placeholder="Digite seu nickname" maxlenght="40"/><br>
@@ -23,7 +23,7 @@
 					<input type="password" name="senha" size="17" placeholder="Digite seu senha"><br>
 					<br><button type="submit">Login</button>
 				</form> <br>
-				<a href='cadastra.php'>Não tem login? Cadastre-se.</a>
+				<a  href='cadastra.php'>Não tem login? Cadastre-se.</a>
 			</div>
 		</div>
 

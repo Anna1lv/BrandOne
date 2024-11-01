@@ -3,10 +3,10 @@ function addInteresse(game, classBlock){
     const xhttp = new XMLHttpRequest();
     xhttp.onload = function() {
       console.log('-->' + this.responseText);
+      atualizaEstado();
     }
     xhttp.open("GET", "addinteresse.php?interesse=" + game, true);
-    xhttp.send();
-    atualizaEstado();
+    xhttp.send();    
 }
 
 function mudaImagem(classBlock){
@@ -18,74 +18,76 @@ function atualizaEstado(){
   xhttp.onload = function() {
     let estado = JSON.parse(this.responseText);
 
-    if(estado.mine){
-      document.getElementById('mine').style.backgroudImage = "url(mine2.png)";
+    console.log("--> " + estado.minecraft);
+
+    if(estado.minecraft){
+      document.querySelector('.mine').style.backgroundImage = "url(../img/mine2.png)";
     }
     else {
-      document.getElementById('mine').style.backgroudImage = "url(mine1.png)";
+      document.querySelector('.mine').style.backgroundImage = "url(../img/mine1.png)";
     }
 
     if(estado.oneshot){
-      document.getElementById('oneshot').style.backgroudImage = "url(oneshot2.png)";
+      document.querySelector('.oneshot').style.backgroundImage = "url(../img/oneshot2.png)";
     }
     else {
-      document.getElementById('oneshot').style.backgroudImage = "url(oneshot1.png)";
+      document.querySelector('.oneshot').style.backgroundImage = "url(../img/oneshot1.png)";
     }
 
     if(estado.thesims){
-      document.getElementById('thesims').style.backgroudImage = "url(thesims2.png)";
+      document.querySelector('.thesims').style.backgroundImage = "url(../img/thesims2.png)";
     }
     else {
-      document.getElementById('thesims').style.backgroudImage = "url(thesims1.png)";
+      document.querySelector('.thesims').style.backgroundImage = "url(../img/thesims1.png)";
     }
 
-    if(estado.hollowknight){
-      document.getElementById('hollowknight').style.backgroudImage = "url(hollowknight2.png)";
+    if(estado.hollownight){
+      document.querySelector('.hollowknight').style.backgroundImage = "url(../img/hollowknight2.png)";
     }
     else {
-      document.getElementById('hollowknight').style.backgroudImage = "url(hollowknight1.png)";
+      document.querySelector('.hollowknight').style.backgroundImage = "url(../img/hollowknight1.png)";
     }
 
     if(estado.cuphead){
-      document.getElementById('cuphead').style.backgroudImage = "url(cuphead2.png)";
+      document.querySelector('.cuphead').style.backgroundImage = "url(../img/cuphead2.png)";
     }
     else {
-      document.getElementById('cuphead').style.backgroudImage = "url(cuphead1.png)";
+      document.querySelector('.cuphead').style.backgroundImage = "url(../img/cuphead1.png)";
     }
 
     if(estado.stardewvalley){
-      document.getElementById('stardewvalley').style.backgroudImage = "url(stadewvalley2.png)";
+      document.querySelector('.stardewvalley').style.backgroundImage = "url(../img/stardewvalley2.png)";
     }
     else {
-      document.getElementById('stardewvalley').style.backgroudImage = "url(stardewvalley1.png)";
+      document.querySelector('.stardewvalley').style.backgroundImage = "url(../img/stardewvalley1.png)";
     }
 
-    if(estado.mario){
-      document.getElementById('mario').style.backgroudImage = "url(mario2.png)";
+    if(estado.supermario){
+      document.querySelector('.mario').style.backgroundImage = "url(../img/mario2.png)";
     }
     else {
-      document.getElementById('maria').style.backgroudImage = "url(mario1.png)";
+      document.querySelector('.mario').style.backgroundImage = "url(../img/mario1.png)";
     }
 
     if(estado.pokemon){
-      document.getElementById('pokemon').style.backgroudImage = "url(pokemon2.png)";
+      document.querySelector('.pokemon').style.backgroundImage = "url(../img/pokemon2.png)";
     }
     else {
-      document.getElementById('pokemon').style.backgroudImage = "url(pokemon1.png)";
+      document.querySelector('.pokemon').style.backgroundImage = "url(../img/pokemon1.png)";
     }
 
     if(estado.tlou){
-      document.getElementById('tlou').style.backgroudImage = "url(tlou2.png)";
+      document.querySelector('.tlou').style.backgroundImage = "url(../img/tlou2.png)";
     }
     else {
-      document.getElementById('tlou').style.backgroudImage = "url(tlou1.png)";
+      document.querySelector('.tlou').style.backgroundImage = "url(../img/tlou1.png)";
     }
 
-    if(estado.oneshot){
-      document.getElementById('ittwo').style.backgroudImage = "url(ittwo2.png)";
+    if(estado.ittwo){
+      document.querySelector('.ittwo').style.backgroundImage = "url(../img/ittwo2.png)";
     }
     else {
-      document.getElementById('ittwo').style.backgroudImage = "url(ittwo1.png)";
+      document.querySelector('.ittwo').style.backgroundImage = "url(../img/ittwo1.png)";
     }
 
   }
