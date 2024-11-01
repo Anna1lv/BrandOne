@@ -8,6 +8,10 @@
 	<link rel="icon" type="image/x-icon" href="img/Lâmpada - BrandOne.png">
 </head>
 	<body class='login'>
+	<div class='sair'> 
+            <a href='../index.php'>Sair</a>
+        </div>
+		<div class='corpo'>
 		<div class='centralizar'> 
 			<div class='boxCenter'>
 				<h3 class='loginh3'>Login</h3>
@@ -27,6 +31,7 @@
 		</div>
 
 		<div class = "bk2"> 
+		</div>
 		</div>
 	</body>
 </html>

@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost
--- Generation Time: 28-Out-2024 às 12:45
+-- Generation Time: 01-Nov-2024 às 14:09
 -- Versão do servidor: 5.7.25
 -- versão do PHP: 7.1.26
 
@@ -42,11 +42,16 @@ CREATE TABLE `interesse` (
 --
 
 INSERT INTO `interesse` (`id_interesse`, `jogo`, `nickname_usu`, `status`) VALUES
-(61, 'oneshot', 'teste', 'ativo'),
-(62, 'minecraft', 'teste', 'ativo'),
-(63, 'supermario', 'teste', 'ativo'),
-(64, 'hollownight', 'teste', 'ativo'),
-(65, 'pokemon', 'teste', 'ativo');
+(99, 'stardewvalley', 'teste', 'inativo'),
+(100, 'oneshot', 'teste', 'inativo'),
+(101, 'supermario', 'teste', 'inativo'),
+(102, 'minecraft', 'teste', 'inativo'),
+(103, 'thesims', 'teste', 'inativo'),
+(104, 'pokemon', 'teste', 'inativo'),
+(105, 'tlou', 'teste', 'inativo'),
+(106, 'hollownight', 'teste', 'inativo'),
+(107, 'ittwo', 'teste', 'inativo'),
+(108, 'cuphead', 'teste', 'inativo');
 
 -- --------------------------------------------------------
 
@@ -116,7 +121,7 @@ ALTER TABLE `usuario`
 -- AUTO_INCREMENT for table `interesse`
 --
 ALTER TABLE `interesse`
-  MODIFY `id_interesse` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=66;
+  MODIFY `id_interesse` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=109;
 
 --
 -- Constraints for dumped tables

@@ -3,6 +3,11 @@
     src: url(../fontes/Heyam.ttf);
 }
 
+@font-face {
+    font-family: 'Whale';
+    src: url(../fontes/DK\ Whale\ Song.otf);
+}
+
 
 .login{
  
@@ -12,9 +17,13 @@
   margin: 0;
 }
 
+.corpo{
+   margin-top: -75px;
+}
 
-logo{
-    background-image: url("../img/Logo - BrandOne 3.png");
+
+.logo{
+    background-image: url("../img/Logo - BrandOne 6.png");
     background-size: 600px 300px;
     background-position: center;
     background-repeat: no-repeat;
@@ -22,29 +31,28 @@ logo{
     height: 150px;
     margin-left: auto;
     margin-right: auto;
-    margin-top: 20px;
-    position: relative;
+    margin-top: -60px;
+    float: left;
+    padding-left: 1200px;
 }
 
+.sair{
+   
+    width: 100px;
+    height: 30px;
+    font-family: "Heyam";
+    margin-top: 20px;
+   
+    font-size: 25px;
+    text-align: center;
+    color:  #fccd76;
+}
 .loginh3{
     font-size: 35px;
     font-family: "Heyam";
     letter-spacing: 1.5px;
 }
 
-/*.bk1 {
-    background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
-    height: 390px;
-    width: 1600px;
-    position: absolute;
-}
-
-  Codigo html: 
-   
-    <div class = "bk1"> 
-			<div class="logo"> </div>
-		</div>  
-*/
 
 .bk2 {
     background-image: url(../img/bkb2.png);
@@ -55,25 +63,26 @@ logo{
     background-color:  #0d002b;
     border: 2px solid black;
     width: 500px;
-    height: 290px;
-    margin-right: auto;
-    border-radius: 30px 30px; /*borda arredondada*/
+    height: 340px;
+    margin-left: 150px;
+    border-radius: 70px 70px; /*borda arredondada*/
     box-shadow: 10px 10px 15px black; /*sombreamento das bordas*/
     text-align: center;
-    padding-top: 90px;
+    padding-top: 60px;
     position: relative;
     font-size: 20px;
+    font-family: "Whale";
     
 }
 
 .centralizar{
-    padding-left: 120px;
-  
+   
+   
     position: relative;
     width: 500px;
     height: 190px;
 
-    padding-top: 200px;
+    margin-top: 200px;
 }
 
 .mylabel{
