@@ -8,11 +8,6 @@
 	<link rel="icon" type="image/x-icon" href="img/Lâmpada - BrandOne.png">
 </head>
 	<body class='login'>
-
-
-		
-
-
 		<div class='centralizar'> 
 			<div class='boxCenter'>
 				<h3 class='loginh3'>Login</h3>
@@ -33,12 +28,5 @@
 
 		<div class = "bk2"> 
 		</div>
-
-		
-	
-		
-	
-
-
 	</body>
 </html>

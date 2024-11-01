@@ -8,6 +8,51 @@
     src: url(fontes/MADE\ TOMMY\ Medium_PERSONAL\ USE.otf);
 }
 
+@font-face {
+    font-family: 'Roblox';
+    src: url(fontes/RobloxFont-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Peach';
+    src: url(fontes/Peach\ Cake.otf);
+}
+
+@font-face {
+    font-family: 'Fruit';
+    src: url(fontes/Fruit\ Days.ttf);
+}
+
+@font-face {
+    font-family: 'Creamy';
+    src: url(fontes/Super\ Creamy\ Personal\ Use.ttf);
+}
+
+@font-face {
+    font-family: 'Cheese';
+    src: url(fontes/Choco\ Cheese.ttf);
+}
+
+@font-face {
+    font-family: 'Weroth';
+    src: url(fontes/WEROTH-PersonalUse.otf);
+}
+
+@font-face {
+    font-family: 'Angry Birds';
+    src: url(fontes/angrybirds-regular.ttf);
+}
+
+@font-face {
+    font-family: 'Jumps';
+    src: url(fontes/DinoJumps-PersonalUse.otf);
+}
+
+@font-face {
+    font-family: 'Whale';
+    src: url(fontes/DK\ Whale\ Song.otf);
+}
+
 body {
     /*background-image: url(wallpaper\ site.gif);*/
     background-repeat: no-repeat;
@@ -99,18 +144,20 @@ body {
 .sobre {
     /* color: whitesmoke; */
     /*color: rgb(30, 3, 56); COR ANTERIOR*/
-    color: rgb(196, 119, 119);
-    height: 50px;
+    color: #dfd4be;
+    height: 60px;
     width: 895px;
     /*border-radius: 10px; */
     /* background-color: rgb(255, 251, 216); COR ANTERIOR */
-    background-image: url(img/bgsob.png);
+    background-image: url(img/bgtxt5.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin-top: -40px;
     margin-left: 325px;
     margin-right: auto;
     text-align: center;
-    font-family: 'Cool';
-    font-size: 13px;
-
+    font-family: 'Angry Birds';
+    font-size: 17px;
 
 
 
@@ -118,20 +165,20 @@ body {
 
 .telaInicio2 {
     /*color: rgb(30, 3, 56); COR ANTERIOR*/
-    color: rgb(0, 0, 0);
-    height: 290px;
+    color: #dfd4be;
+    height: 260px;
     /*width: 1300px; largura anteriormente*/
     width: 895px;
-    margin-top: 25px;
+    margin-top: 20px;
      /* background-color: rgb(255, 251, 216); COR ANTERIOR*/
-     background-image: url(img/bgtxt.png);
+     background-image: url(img/bgtxt5.png);
      background-repeat: no-repeat;
      background-size: 100%;
     margin-left: 325px;
     margin-right: auto;
-    font-family: 'Cool';
-    font-size: 13px;
-    padding-top: 30px;
+    font-family: 'Whale';
+    font-size: 15px;
+    /* padding-top: 5px; */
     text-align: justify;
     /*border-radius: 10px;*/
 
