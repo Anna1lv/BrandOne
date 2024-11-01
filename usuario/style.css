@@ -1,10 +1,11 @@
 .login{
  
-  color: white;
+ background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
+ color: white;
   background-size: 100vw 100vh;
 }
 
-.logo{
+/*.logo{
     background-image: url("../img/Logo - BrandOne 3.png");
     background-size: 600px 300px;
     background-position: center;
@@ -16,28 +17,63 @@
     margin-top: 20px;
 
 }
-
-.bk1 {
-    background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
+*/
+logo{
+    background-image: url("../img/Logo - BrandOne 3.png");
+    background-size: 600px 300px;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 1000px;
+    height: 150px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    position: relative;
 }
 
+/*.bk1 {
+    background-image: linear-gradient(100deg, #CB4F57, #EB9961, #FCF4B6);
+    height: 390px;
+    width: 1600px;
+    position: absolute;
+}
+
+  Codigo html: 
+   
+    <div class = "bk1"> 
+			<div class="logo"> </div>
+		</div>  
+*/
+
 .bk2 {
-    background-image: url(img/Banner\ Hollow\ Knight\ 2.png);
+    background-image: url(../img/bkb2.png);
+    height: 400px;
+    width: 1600px;
+    margin-left: auto;
+    margin-right: auto;
+   
 }
 .boxCenter{
     background-color:  #0d002b;
-    margin-left: auto;
     border: 2px solid black;
     width: 500px;
     height: 290px;
-    margin-left: auto;
     margin-right: auto;
-    margin-top: 50px;
     border-radius: 30px 30px; /*borda arredondada*/
     box-shadow: 10px 10px 15px black; /*sombreamento das bordas*/
     text-align: center;
     padding-top: 90px;
+    position: relative;
+}
 
+.centralizar{
+    padding-left: 120px;
+  
+    position: relative;
+    width: 500px;
+    height: 190px;
+
+    padding-top: 200px;
 }
 
 .mylabel{
