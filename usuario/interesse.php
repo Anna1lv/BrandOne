@@ -42,6 +42,8 @@
     </div>
     </div>
 
-    
+    <script>
+        atualizaEstado();
+    </script>
 </body>
 </html>

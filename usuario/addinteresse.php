@@ -47,7 +47,7 @@
 		}
 	}
 	else if ($id_interesse && $status == 'inativo'){
-		
+
 		// deixar o status ativo
 		$query = "UPDATE interesse SET status = 1 WHERE id_interesse = ?";			
 		$stm = $db->prepare($query);
@@ -59,6 +59,7 @@
 		}
 		else {
 			print "<p>Erro ao atualizar interesse</p>";
+		}
 	}
 	else if ($id_interesse == 0){
 		$query = "INSERT INTO interesse (nickname_usu, jogo) VALUES(?, ?)";			

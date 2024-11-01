@@ -2,8 +2,8 @@
     session_start();	
     $nickname = $_SESSION['nickname'];
 	
-	$interesses = ['mine' => false, 'oneshot' => false, 'thesims' => false, 'hollowknight' => false, 'cuphead' => false,
-				   'stardewvalley' => false, 'mario' => false, 'pokemon' => false, 'tlou' => false, 'ittwo' => false];
+	$interesses = ['minecraft' => false, 'oneshot' => false, 'thesims' => false, 'hollownight' => false, 'cuphead' => false,
+				   'stardewvalley' => false, 'supermario' => false, 'pokemon' => false, 'tlou' => false, 'ittwo' => false];
 
 	/* Conectando com o banco de dados para cadastrar registros */
 	$datasource = 'mysql:host=localhost;dbname=brandone';
@@ -18,7 +18,8 @@
 	
 	while($row = $stm->fetch()) {
 		$jogo = $row['jogo'];
-		$interesses[$jogo] = true;		
+		$status = $row['status'] == 'ativo' ? true: false;
+		$interesses[$jogo] = $status;		
 	}
 	$r = json_encode($interesses);
 	print $r;
