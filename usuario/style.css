@@ -23,6 +23,7 @@
 }
 
 
+
 .logo{
     background-image: url("../img/Logo - BrandOne 6.png");
     background-size: 600px 300px;
@@ -59,6 +60,12 @@
     letter-spacing: 1.5px;
 }
 
+.cadastroh3{
+    font-size: 35px;
+    font-family: "Heyam";
+    letter-spacing: 1.5px;
+}
+
 
 .bk2 {
     background-image: url(../img/bkb2.png);
@@ -80,6 +87,17 @@
     font-family: "Whale";
     
 }
+
+.deixarreto{
+    margin-top: -30px;
+ }
+
+ .deixarreto2{
+    margin-top: -30px;
+ }
+
+    
+
 
 .centralizar{
    
@@ -103,12 +121,22 @@ input{
     border-radius: 10px 10px;
     height: 25px;
     text-align: center;
+    
 }
+
+.input{
+    border-radius: 10px 10px;
+    height: 30px;
+    text-align: center;
+    
+}
+
+
 
 button{
     border-radius: 20px 20px;
     height: 35px;
-    width: 70px;
+    width: 75px;
     color: #0d002b;
     background-color: #fccd76;
     border: none;

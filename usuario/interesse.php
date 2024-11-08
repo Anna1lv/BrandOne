@@ -19,7 +19,7 @@
         <div class='sair'> 
             <a href='../index.php'>Sair</a>
         </div>
-        <div class='selecione'>Selecione seus interesses</div>
+        <div class='selecione'>Selecione seus <br> interesses</div>
         <div class='prosseguir'>Prosseguir</div>
     </nav> 
    
