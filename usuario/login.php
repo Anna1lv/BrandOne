@@ -9,7 +9,7 @@
 </head>
 	<body class='login'>
 	<div class='sair'> 
-            <a href='../index.php'>Sair</a>
+            <a class='saircor'href='../index.php'>Sair</a>
         </div>
 		<div class='corpo'>
 		<div class='centralizar'> 
@@ -19,7 +19,7 @@
 					<label class='mylabel'>Nickname:</label>
 					<input name="nickname" size="17" placeholder="Digite seu nickname" maxlenght="40"/><br>
 					<label class='mylabel'>Senha:</label>
-					<input type="password" name="senha" size="17" placeholder="Digite seu senha"><br>
+					<input type="password" name="senha" size="17" placeholder="Digite sua senha"><br>
 					<br><button type="submit">Login</button>
 				</form> <br>
 				<a  href='cadastra.php'>Não tem login? Cadastre-se.</a>
