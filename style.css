@@ -72,6 +72,7 @@ body {
     position: relative;
     height: 358px;
     width: 1550px;
+    margin-top: 100px;
     /* background-color: rgb(228, 203, 135);*/
     background-image: url(img/Banner\ Hollow\ Knight\ 2.png);
     /*background-image: url(img/Logo\ -\ BrandOne.png);*/
@@ -89,7 +90,7 @@ body {
     float: right;
     width: 150px;
     color: #FCCD76;
-    padding: 45px 0px;
+    padding: 30px 30px;
     /*primerio valor pra cima e pra baixo, segundo valor pra esquerda e direita*/
 }
 
@@ -102,7 +103,7 @@ body {
     float: right;
     width: 150px;
     color: #a74c87;
-    padding: 45px 0px;
+    padding: 30px 30px;
 }
 
 /* .menulogo {

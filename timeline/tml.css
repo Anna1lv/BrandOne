@@ -142,48 +142,14 @@
   .sidebarRow h4 {
     margin-left: 20px;
     font-weight: 600;
-    color: white;
+    color: aliceblue;
   }
   
   .sidebarRow .material-icons {
     font-size: xx-large;
     color: #2e81f4;
   }
-  
-  /* story */
-  .story {
-    position: relative;
-    background-repeat: no-repeat;
-    background-size: cover;
-    width: 120px;
-    height: 200px;
-    box-shadow: 0px 5px 17px -7px rgba(0, 0, 0, 0.75);
-    border-radius: 10px;
-    margin-right: 10px;
-    transition: transform 100ms ease-in;
-    cursor: pointer;
-  }
-  
-  .story:hover {
-    transform: scale(1.07);
-  }
-  
-  .story__avatar {
-    margin: 10px;
-    color: blue;
-  }
-  
-  .story h4 {
-    position: absolute;
-    bottom: 20px;
-    left: 20px;
-    color: white;
-  }
-  
-  .storyReel {
-    padding: 10px 0;
-    display: flex;
-  }
+
   
   .main__body {
     display: flex;
@@ -213,7 +179,7 @@
     display: flex;
     margin-top: 30px;
     flex-direction: column;
-    background-color: white;
+    background-color: #31294d;
     border-radius: 15px;
     box-shadow: 0px 5px 7px -7px rgba(0, 0, 0, 0.75);
     width: 100%;
@@ -238,7 +204,7 @@
     padding: 15px 20px;
     margin: 0 10px;
     border-radius: 999px;
-    background-color: #eff2f5;
+    background-color: #6e6b92;
   }
   
   .messageSender__bottom {
@@ -271,7 +237,7 @@
     width: 100%;
     margin-top: 15px;
     border-radius: 15px;
-    background-color: white;
+    background-color: #31294d;
     box-shadow: 0px 5px 7px -7px rgba(0, 0, 0, 0.75);
   }
   
@@ -292,6 +258,7 @@
   
   .post__topInfo h3 {
     font-size: medium;
+    color: aliceblue;
   }
   
   .post__topInfo p {
@@ -303,6 +270,7 @@
     margin-top: 10px;
     margin-bottom: 10px;
     padding: 15px 25px;
+    color: aliceblue;
   }
   
   .post__options {
