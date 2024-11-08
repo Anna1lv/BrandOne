@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=x, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="style.css">
-	<link rel="icon" type="image/x-icon" href="img/Lâmpada - BrandOne.png">
+	<link rel="icon" type="image/x-icon" href="../img/Lâmpada - BrandOne.png">
 </head>
 	<body class='login'>
 	<div class='sair'> 
@@ -14,6 +14,7 @@
 		<div class='corpo'>
 		<div class='centralizar'> 
 			<div class='boxCenter'>
+			<div class='deixarreto'>
 				<h3 class='loginh3'>Login</h3>
 				<form method="post" action="confirmalogin.php">
 					<label class='mylabel'>Nickname:</label>
@@ -23,6 +24,7 @@
 					<br><button type="submit">Login</button>
 				</form> <br>
 				<a  href='cadastra.php'>Não tem login? Cadastre-se.</a>
+			</div>
 			</div>
 		</div>
 

@@ -4,18 +4,29 @@
 		<link rel="stylesheet" href="style.css">
 	</head>
 	<body class='login'>
+	<div class='sair'> 
+            <a class='saircor'href='login.php'>Voltar</a>
+        </div>
+		<div class='corpo'>
 		<div class='centralizar'> 
 			<div class='boxCenter'>
-				<h3>Cadastro</h3>
-				<form method="post" action="confirmalogin.php">
+				<div class='deixarreto'>
+				<h3 class='cadastroh3'>Cadastro</h3>
+				<form method="post" action="salva.php">
 					<label class='mylabel'>Nickname:</label>
-					<input name="nickname" size="17" placeholder="Digite seu nickname" maxlenght="40"/><br>
+					<input class= 'input' name="nickname" size="17" placeholder="Digite seu nickname" maxlenght="40"/><br>
 					<label class='mylabel'>Senha:</label>
-					<input type="password" name="senha" size="17" placeholder="Digite seu senha"><br>
+					<input class= 'input'type="password" name="senha" size="17" placeholder="Digite sua senha"><br>
+					<label class='mylabel'>Email:</label>
+					<input class= 'input' name="email" size="17" placeholder="Digite seu email" autocomplete='off'/><br>
+            		<label class='mylabel'>Telefone:</label>
+					<input class= 'input' name="telefone" size="17" placeholder="Digite seu telefone"/><br>
 					<br><button type="submit">Cadastro</button>
 				</form> <br>
-				<a href='cadastra.php'>Não tem login? Cadastre-se.</a>
+				</div>
+				
 			</div>
+		</div>
 		</div>
 
 		<div class="logo">
