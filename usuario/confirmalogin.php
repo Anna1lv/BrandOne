@@ -26,11 +26,13 @@ if ($stm -> fetch()) {
 	$_SESSION['nickname'] = $nickname;
 	
 	// Redirecionando para a página inicial.
-	header("location:interesse.php");
+	header("location:tml.php");
+	
 } else {
 	// Caso usuário ou senha estejam incorretos.
-	print "<p>Usuário e/ou Senha Inválidos!</p>";
-	print "<a href='login.php'>Voltar</a>";
+	//print "<p>Usuário e/ou Senha Inválidos!</p>";
+	//print "<a href='login.php'>Voltar</a>";
+	header("location:loginincorreto.php");
 }
 
 if(!$stm->execute()) {

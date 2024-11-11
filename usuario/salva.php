@@ -28,12 +28,10 @@
 	$stm->bindParam(4, $telefone);
 		
 	if($stm->execute()) {
-		print "<p>Cadastro efetuado com sucesso</p>";
-		print "<a href='paginainicial.php'>Voltar</a>";
+		header("location:interesse.php");
 	}
 	else {
-		print "<p>Erro ao cadastrar usuário!</p>";
-		print "<a href='cadastra.php'>Voltar</a>";
+		header("location:cadastraincorreto.php");
 	}	
 
 ?>
