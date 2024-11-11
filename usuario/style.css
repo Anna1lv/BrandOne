@@ -12,7 +12,9 @@
 .login{
  
  /*background-image: linear-gradient(100deg, #0a0322, #6e6b92, #6e6b92, #0a0322); */
+  /*background-image: url("../img/background.gif"); */
   background-image: url("../img/background.gif");
+  background-image: linear-gradient( #6e6b92, #0a0322, #0a0322, #0a0322);
   color: white;
   background-size: 100vw 100vh;
   margin: 0;
@@ -23,20 +25,20 @@
 }
 
 
-
 .logo{
     background-image: url("../img/Logo - BrandOne 6.png");
     background-size: 600px 300px;
     background-position: center;
     background-repeat: no-repeat;
-    width: 1000px;
+    width: 700px;
     height: 150px;
-    margin-left: auto;
+    margin-left: 760px;
     margin-right: auto;
     margin-top: -70px;
     float: left;
-    padding-left: 1200px;
+  
 }
+
 
 .sair{
    
@@ -68,7 +70,8 @@
 
 
 .bk2 {
-    background-image: url(../img/bkb2.png);
+    /*background-image: url(../img/bkb2.png);*/
+    background-image: url("../img/testebk.png");
     height: 400px;
    
 }
@@ -93,7 +96,7 @@
  }
 
  .deixarreto2{
-    margin-top: -30px;
+    margin-top: 100px;
  }
 
     
