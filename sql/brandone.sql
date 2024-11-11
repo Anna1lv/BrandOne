@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost
--- Generation Time: 01-Nov-2024 às 14:09
+-- Generation Time: 11-Nov-2024 às 12:44
 -- Versão do servidor: 5.7.25
 -- versão do PHP: 7.1.26
 
@@ -21,8 +21,6 @@ SET time_zone = "+00:00";
 --
 -- Database: `brandone`
 --
-CREATE DATABASE IF NOT EXISTS `brandone` DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
-USE `brandone`;
 
 -- --------------------------------------------------------
 
@@ -43,15 +41,15 @@ CREATE TABLE `interesse` (
 
 INSERT INTO `interesse` (`id_interesse`, `jogo`, `nickname_usu`, `status`) VALUES
 (99, 'stardewvalley', 'teste', 'inativo'),
-(100, 'oneshot', 'teste', 'inativo'),
-(101, 'supermario', 'teste', 'inativo'),
+(100, 'oneshot', 'teste', 'ativo'),
+(101, 'supermario', 'teste', 'ativo'),
 (102, 'minecraft', 'teste', 'inativo'),
-(103, 'thesims', 'teste', 'inativo'),
+(103, 'thesims', 'teste', 'ativo'),
 (104, 'pokemon', 'teste', 'inativo'),
-(105, 'tlou', 'teste', 'inativo'),
-(106, 'hollownight', 'teste', 'inativo'),
-(107, 'ittwo', 'teste', 'inativo'),
-(108, 'cuphead', 'teste', 'inativo');
+(105, 'tlou', 'teste', 'ativo'),
+(106, 'hollownight', 'teste', 'ativo'),
+(107, 'ittwo', 'teste', 'ativo'),
+(108, 'cuphead', 'teste', 'ativo');
 
 -- --------------------------------------------------------
 
@@ -66,6 +64,14 @@ CREATE TABLE `timeline` (
   `respo_timeline` varchar(300) COLLATE utf8_bin NOT NULL,
   `datahora_timeline` datetime NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+
+--
+-- Extraindo dados da tabela `timeline`
+--
+
+INSERT INTO `timeline` (`id_timeline`, `id_interesse`, `coment_timeline`, `respo_timeline`, `datahora_timeline`) VALUES
+(1, 101, 'oi oi ', 'teste', '2024-11-08 02:00:00'),
+(2, 102, 'ola', 'hey hey', '2024-11-06 03:00:00');
 
 -- --------------------------------------------------------
 
@@ -122,6 +128,12 @@ ALTER TABLE `usuario`
 --
 ALTER TABLE `interesse`
   MODIFY `id_interesse` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=109;
+
+--
+-- AUTO_INCREMENT for table `timeline`
+--
+ALTER TABLE `timeline`
+  MODIFY `id_timeline` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- Constraints for dumped tables
