@@ -10,7 +10,7 @@ session_start();
     <meta name="viewport" content="width=x, initial-scale=1.0">
     <title>BrandOne</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="img/Lâmpada - BrandOne.png">
+    <link rel="icon" type="image/x-icon" href="img/Lampada - BrandOne.png">
 </head>
 <body>
     <div class="geral">
