@@ -85,10 +85,93 @@
         </div>
 
         <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>Stardew Valley</h4>
+        </div>
+
+        <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>OneShot</h4>
+        </div>
+
+        <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>Super Mario</h4>
+        </div>
+
+        <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>Minecraft</h4>
+        </div>
+
+        <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>The sims 4</h4>
+        </div>
+
+        <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>Pokémon</h4>
+        </div>
+
+        <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>The Last Of Us</h4>
+        </div>
+
+        <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>Hollow Night</h4>
+        </div>
+
+        <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>It Takes Two</h4>
+        </div>
+
+        <div class="sidebarRow">
+          <span class="material-icons"> favorite </span>
+          <h4>Cuphead</h4>
+        </div>
+
+        <div class="sidebarRow">
 
 <?php
+
+$interesses = [
+  'stardewvalley' => 'Stardew Valley',
+  'oneshot' => 'OneShot',
+  'supermario' => 'Super Mario',
+  'minecraft' => 'Minecraft',
+  'thesims' => 'The Sims',
+  'pokemon' => 'Pokemon',
+  'tlou' => 'The Last of Us',
+  'hollownight' => 'Hollow Night',
+  'ittwo' => 'It Takes Two',
+  'cuphead' => 'Cuphead'
+];
+
+$selected_options = [];
+	/* Conectando com o banco de dados para cadastrar registros */
+	$datasource = 'mysql:host=localhost;dbname=brandone';
+	$user = 'root';
+	$pass = 'vertrigo';
+	$db = new PDO($datasource, $user, $pass);
+
+	$query = "SELECT * FROM interesse WHERE nickname_usu = ? AND status = 'ativo'";			
+	$stm = $db->prepare($query);
+	$stm->bindParam(1, $nickname);
+	$stm->execute();
+	
+	while($row = $stm->fetch()) {
+		$jogo = $row['jogo'];
+		/*$status = $row['status'] == 'ativo' ? true: false;
+		$interesses[$jogo] = $status;		*/
+    $selected_options[] = $jogo;
+	}
+
   // Simula dados anteriormente selecionados pelo usuário (geralmente vindos do banco de dados)
-  $selected_options = ['stardewvalley', 'oneshot', 'supermario', 'minecraft', 'thesims', 'pokemon', 'tlou', 'hollownight', 'ittwo', 'cuphead'];
+  //$selected_options = ['stardewvalley', 'oneshot', 'supermario', 'minecraft', 'thesims', 'pokemon', 'tlou', 'hollownight', 'ittwo', 'cuphead'];
 
   // Todas as opções disponíveis para a caixa de seleção
   $options = [
@@ -104,30 +187,15 @@
       'cuphead' => 'Cuphead',
   ];
 
-  if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-      // Captura as opções enviadas pelo formulário
-      $selected_options = isset($_POST['options']) ? $_POST['options'] : [];
-
-      // Exemplo: salvar as opções no banco de dados (não implementado)
-      // saveSelectedOptions($selected_options);
-
-      echo "<p>Você selecionou:</p>";
-      echo "<ul>";
-      foreach ($selected_options as $selected) {
-          echo "<li>" . htmlspecialchars($options[$selected]) . "</li>";
-      }
-      echo "</ul>";
-  }
+  
 ?>
   <form method="POST">
         <p>Selecione suas opções:</p>
         <select name="options[]" multiple size="4">
-            <?php foreach ($options as $value => $label): ?>
+            <?php foreach ($selected_options as $value): ?>
                 <option 
-                    value="<?php echo htmlspecialchars($value); ?>" 
-                    <?php echo in_array($value, $selected_options) ? 'selected' : ''; ?>
-                >
-                    <?php echo htmlspecialchars($label); ?>
+                    value="<?php echo htmlspecialchars($value); ?>">
+                    <?php echo htmlspecialchars($options[$value]); ?>
                 </option>
             <?php endforeach; ?>
         </select>
