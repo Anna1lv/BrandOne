@@ -85,23 +85,55 @@
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> people </span>
-          <h4>People</h4>
-        </div>
 
-        <div class="sidebarRow">
-          <span class="material-icons"> chat </span>
-          <h4>Messenger</h4>
-        </div>
+<?php
+  // Simula dados anteriormente selecionados pelo usuário (geralmente vindos do banco de dados)
+  $selected_options = ['stardewvalley', 'oneshot', 'supermario', 'minecraft', 'thesims', 'pokemon', 'tlou', 'hollownight', 'ittwo', 'cuphead'];
 
-        <div class="sidebarRow">
-          <span class="material-icons"> video_library </span>
-          <h4>Videos</h4>
-        </div>
+  // Todas as opções disponíveis para a caixa de seleção
+  $options = [
+      'stardewvalley' => 'Stardew Valley',
+      'oneshot' => 'OneShot',
+      'supermario' => 'Super Mario',
+      'minecraft' => 'Minecraft',
+      'thesims' => 'The Sims',
+      'pokemon' => 'Pokemon',
+      'tlou' => 'The Last of Us',
+      'hollownight' => 'Hollow Night',
+      'ittwo' => 'It Takes Two',
+      'cuphead' => 'Cuphead',
+  ];
 
-        <div class="sidebarRow">
-          <span class="material-icons"> expand_more </span>
-          <h4>More</h4>
+  if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+      // Captura as opções enviadas pelo formulário
+      $selected_options = isset($_POST['options']) ? $_POST['options'] : [];
+
+      // Exemplo: salvar as opções no banco de dados (não implementado)
+      // saveSelectedOptions($selected_options);
+
+      echo "<p>Você selecionou:</p>";
+      echo "<ul>";
+      foreach ($selected_options as $selected) {
+          echo "<li>" . htmlspecialchars($options[$selected]) . "</li>";
+      }
+      echo "</ul>";
+  }
+?>
+  <form method="POST">
+        <p>Selecione suas opções:</p>
+        <select name="options[]" multiple size="4">
+            <?php foreach ($options as $value => $label): ?>
+                <option 
+                    value="<?php echo htmlspecialchars($value); ?>" 
+                    <?php echo in_array($value, $selected_options) ? 'selected' : ''; ?>
+                >
+                    <?php echo htmlspecialchars($label); ?>
+                </option>
+            <?php endforeach; ?>
+        </select>
+        <br><br>
+        <button type="submit">Salvar</button>
+    </form>
         </div>
       </div>
       <!-- sidebar ends -->
