@@ -21,7 +21,8 @@
 					<input name="nickname" size="17" placeholder="Digite seu nickname" maxlenght="40"/><br>
 					<label class='mylabel'>Senha:</label>
 					<input type="password" name="senha" size="17" placeholder="Digite sua senha"><br>
-					<br><button type="submit">Login</button>
+					<br>
+					<button type="submit">Login</button>
 				</form> <br>
 				<a  href='cadastra.php'>Não tem login? Cadastre-se.</a>
 			</div>
