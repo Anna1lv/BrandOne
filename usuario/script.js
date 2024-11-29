@@ -18,6 +18,8 @@ function atualizaEstado(){
   xhttp.onload = function() {
     let estado = JSON.parse(this.responseText);
 
+  
+
     if(estado.minecraft){
       document.querySelector('.mine').style.backgroundImage = "url(../img/mine2.png)";
     }
