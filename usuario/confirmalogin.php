@@ -26,13 +26,13 @@ if ($stm -> fetch()) {
 	$_SESSION['nickname'] = $nickname;
 	
 	// Redirecionando para a página inicial.
-	header("location:tml.php");
+	header("location:/Brandone/timeline/tml.php");
 	
 } else {
 	// Caso usuário ou senha estejam incorretos.
 	//print "<p>Usuário e/ou Senha Inválidos!</p>";
 	//print "<a href='login.php'>Voltar</a>";
-	header("location:loginincorreto.php");
+	header("location:tml.php");
 }
 
 if(!$stm->execute()) {
