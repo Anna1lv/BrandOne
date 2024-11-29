@@ -1,3 +1,8 @@
+<?php
+
+session_start();
+$nickname= $_SESSION['nickname'];
+?>
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -9,9 +14,43 @@
 </head>
 	<body class='perfil'>
         <div class='bloco1'> 
-  
+            <div class="bloco2">
+                <div class="foto">
+                  
+                <?php
+
+$datasource = 'mysql:host=localhost;dbname=brandone';
+	$user = 'root';
+	$pass = 'vertrigo';
+	$db = new PDO($datasource, $user, $pass);
+
+
+$sql = "SELECT foto FROM usuario WHERE nickname_usu = ?";
+$stmt = $db->prepare($sql);
+$stmt->bindParam( 1, $nickname);
+$stmt->execute();
+
+if ($row = $stmt->fetch()) {
     
+    $foto = $row['foto'];
+
+
+} else {
+    die("Usuário não encontrado.");
+}
+?>
+            <img src="imagens/<?php print $foto; ?>" width="100px">
+                </div>
+                <form action="upload_foto.php" method="POST" enctype="multipart/form-data">
+                    <label for="foto">Selecione uma nova foto:</label>
+                    <input type="file" name="foto" id="foto" accept="image/*" required>
+                    <button type="submit">Atualizar Foto</button>
+                </form>  
+                <div class="nome"> Usuario</div>    
+            </div>
         </div>
+        
+
 	
 	</body>
 </html>
