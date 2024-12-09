@@ -3,6 +3,10 @@
     src: url(../fontes/Heyam.ttf);
 }
 
+@font-face {
+    font-family: 'Whale';
+    src: url(../fontes/DK\ Whale\ Song.otf);
+}
 
 .perfil{
     background: rgb(18,10,46);
@@ -30,9 +34,60 @@
     position: absolute;
     margin-top: 50px;
     border: solid 5px #0a0322;
-
     background-position: center;
+}
 
+label{
+    margin-top: 220px;
+    color: #ffffff;
+    position: absolute;
+    margin-left: 60px;
+    font-family: "Whale";
+    font-size: 20px;
+    padding: 10px 10px;
+    width: 120px;
+    background:#382d58;
+    display: block;
+    cursor: pointer;
+    border-radius: 90px;
+    text-align: center;
+
+}
+    
+input{
+    margin-top: 225px;
+    color: #ffffff;
+    position: absolute;
+    margin-left: 60px;
+    font-family: "Whale";
+    font-size: 15px;
+    display: none;
+}
+
+h3{
+    color: #ffffff;
+ 
+    margin-left: 60px;
+    font-family: "Whale";
+    font-size: 22px;
+    margin-left: 40px;
+    letter-spacing: 1.0px;
+  
+}
+
+button {
+    margin-top: 270px;
+    color: #ffffff;
+    position: absolute;
+    margin-left: 60px;
+    font-family: "Whale";
+    font-size: 20px;
+    padding: 10px 10px;
+    width: 140px;
+    background:#382d58;
+    border-radius: 90px;
+    cursor: pointer;
+    border: none;
 }
 
 img{
@@ -59,6 +114,7 @@ img{
     margin-top: 150px;
     color: aliceblue;
     font-family: "Heyam";
+    text-align: left;
 }
 
 .bloco2{
@@ -69,6 +125,17 @@ img{
     margin-right: auto;
     margin-top: 100px;
     border-radius: 80px 80px 0px 0px;
+}
+
+.informacao{
+    background-color: #382d58;
+    height: 320px;
+    width: 300px;
+    margin-left: 260px;
+    margin-top: 130px;
+    position: absolute;
+    border-radius: 10px 10px 40px 10px;
+  
 }
 
 
