@@ -85,52 +85,52 @@
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>Stardew Valley</h4>
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>OneShot</h4>
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>Super Mario</h4>
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>Minecraft</h4>
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>The sims 4</h4>
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>Pokémon</h4>
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>The Last Of Us</h4>
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>Hollow Night</h4>
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>It Takes Two</h4>
         </div>
 
         <div class="sidebarRow">
-          <span class="material-icons"> favorite </span>
+          <span class="material-icons"> local_activity </span>
           <h4>Cuphead</h4>
         </div>
 
