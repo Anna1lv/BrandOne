@@ -84,59 +84,7 @@
           <h4><?php print $nickname ?></h4>
         </div>
 
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>Stardew Valley</h4>
-        </div>
-
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>OneShot</h4>
-        </div>
-
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>Super Mario</h4>
-        </div>
-
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>Minecraft</h4>
-        </div>
-
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>The sims 4</h4>
-        </div>
-
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>Pokémon</h4>
-        </div>
-
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>The Last Of Us</h4>
-        </div>
-
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>Hollow Night</h4>
-        </div>
-
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>It Takes Two</h4>
-        </div>
-
-        <div class="sidebarRow">
-          <span class="material-icons"> local_activity </span>
-          <h4>Cuphead</h4>
-        </div>
-
-        <div class="sidebarRow">
-
-<?php
+        <?php
 
 $interesses = [
   'stardewvalley' => 'Stardew Valley',
@@ -189,20 +137,20 @@ $selected_options = [];
 
   
 ?>
-  <form method="POST">
-        <p>Selecione suas opções:</p>
-        <select name="options[]" multiple size="4">
+  
+        
             <?php foreach ($selected_options as $value): ?>
-                <option 
-                    value="<?php echo htmlspecialchars($value); ?>">
-                    <?php echo htmlspecialchars($options[$value]); ?>
-                </option>
+                
+                <div class="sidebarRow" onclick="window.open('?interesse=<?php echo htmlspecialchars($value); ?>', '_self')">
+                  <span class="material-icons">local_activity</span>
+                  <h4><?php echo htmlspecialchars($options[$value]); ?></h4>
+                </div>
             <?php endforeach; ?>
-        </select>
-        <br><br>
-        <button type="submit">Salvar</button>
-    </form>
-        </div>
+       
+        
+
+        
+   
       </div>
       <!-- sidebar ends -->
 
@@ -218,6 +166,13 @@ $selected_options = [];
               alt=""
             />
             <form action='inserir.php' method='post' id='publishForm'>
+              <?php
+                $interesse = "";
+                if (isset($_GET['interesse'])){
+                  $interesse = $_GET['interesse'];
+                }
+              ?>
+              <input type='hidden' name='interesse' value="<?php print $interesse ?>" >
               <input class="messageSender__input" placeholder="What's on your mind?" type="text" name='coment'/>
             </form>
           </div>
@@ -323,11 +278,22 @@ $selected_options = [];
         <!-- post ends -->
 <?php
 
-$query = "SELECT * FROM timeline 
-                       JOIN interesse ON timeline.id_interesse = interesse.id_interesse
-                       WHERE interesse.nickname_usu = ?";
-    $stm = $db -> prepare($query);
-    $stm->bindParam(1, $nickname);
+if (isset($_GET['interesse'])){
+  $interesse = $_GET['interesse'];
+  $query = "SELECT * FROM timeline 
+      JOIN interesse ON timeline.id_interesse = interesse.id_interesse
+      WHERE interesse.nickname_usu = ? AND interesse.jogo='$interesse'";
+
+}
+else {
+    $query = "SELECT * FROM timeline 
+      JOIN interesse ON timeline.id_interesse = interesse.id_interesse
+      WHERE interesse.nickname_usu = ?";
+}
+
+$stm = $db -> prepare($query);
+$stm->bindParam(1, $nickname);
+
     
     if ($stm -> execute()) {
         $result = $stm->fetchAll(PDO::FETCH_ASSOC);
