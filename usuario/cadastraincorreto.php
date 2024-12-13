@@ -15,7 +15,7 @@
 		<div class='centralizar'> 
 			<div class='boxCenter'>
 			<div class='deixarreto2'>
-				<h3 class='loginh3'>Cadastro Incorreto</h3>
+				<h3 class='loginh3'>User ja Cadastrado</h3>
 				
 				<a  href='cadastra.php'>Voltar</a>
 			</div>

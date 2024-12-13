@@ -20,7 +20,9 @@
             <a href='../index.php'>Sair</a>
         </div>
         <div class='selecione'>Selecione seus <br> interesses</div>
-        <div class='prosseguir'>Prosseguir</div>
+        <div class='prosseguir'>
+            <a href='../timeline/tml.php'>Prosseguir</a>   
+        </div>
     </nav> 
    
 
