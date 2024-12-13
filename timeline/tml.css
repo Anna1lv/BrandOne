@@ -303,6 +303,7 @@
     background-color: #eff2f5;
     border-radius: 10px;
   }
+
   
   @media (max-width: 768px) {
     .sidebar {
@@ -355,4 +356,5 @@
       padding: 10px 50px;
     }
   }
+
   
