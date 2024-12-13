@@ -1,7 +1,7 @@
 <?php
 
 session_start();
-$nickname= $_SESSION['nickname'];
+$nickname = $_SESSION['nickname'];
 ?>
 <!DOCTYPE html>
 <html lang="pt-br">
@@ -13,7 +13,10 @@ $nickname= $_SESSION['nickname'];
 	<link rel="icon" type="image/x-icon" href="../img/Lâmpada - BrandOne.png">
 </head>
 	<body class='perfil'>
-        <div class='bloco1'> 
+        <div class='bloco1'>
+            <div class="informacao">
+                <h3>Informações do Usuário</h3>
+            </div> 
             <div class="bloco2">
                 <div class="foto">
                   
@@ -42,11 +45,14 @@ if ($row = $stmt->fetch()) {
             <img src="imagens/<?php print $foto; ?>" width="100px">
                 </div>
                 <form action="upload_foto.php" method="POST" enctype="multipart/form-data">
-                    <label for="foto">Selecione uma nova foto:</label>
+                    <label for="foto">Alterar Foto</label>
                     <input type="file" name="foto" id="foto" accept="image/*" required>
-                    <button type="submit">Atualizar Foto</button>
+                    <button type="submit">Salvar teste</button>
                 </form>  
-                <div class="nome"> Usuario</div>    
+                <?php 
+                $usuario = $_SESSION['nickname'];
+                print "<div class='nome'> $nickname</div>";
+                ?>
             </div>
         </div>
         
