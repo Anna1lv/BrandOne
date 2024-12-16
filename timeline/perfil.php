@@ -47,7 +47,7 @@ if ($row = $stmt->fetch()) {
                 <form action="upload_foto.php" method="POST" enctype="multipart/form-data">
                     <label for="foto">Alterar Foto</label>
                     <input type="file" name="foto" id="foto" accept="image/*" required>
-                    <button type="submit">Salvar teste</button>
+                    <button type="submit">Salvar</button>
                 </form>  
                 <?php 
                 $usuario = $_SESSION['nickname'];
