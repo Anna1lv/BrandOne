@@ -32,7 +32,7 @@ if ($stm -> fetch()) {
 	// Caso usuário ou senha estejam incorretos.
 	//print "<p>Usuário e/ou Senha Inválidos!</p>";
 	//print "<a href='login.php'>Voltar</a>";
-	header("location:tml.php");
+	header("location:/Brandone/usuario/loginincorreto.php");
 }
 
 if(!$stm->execute()) {
